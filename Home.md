@@ -1,1 +1,1 @@
-Welcome to the e4macs wiki!
+Quick Update Site [build guide](http://help.eclipse.org/kepler/index.jsp).
