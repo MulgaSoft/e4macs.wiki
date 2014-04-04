@@ -1,4 +1,4 @@
-## Building
+
 1. Open site.xml in the Update Site project (e.g. Emacs+Update):
 ![Update Site View] (images/building/UpdateSiteMap.png)
 1. Click Synchronize
