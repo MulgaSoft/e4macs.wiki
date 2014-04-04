@@ -1,1 +1,1 @@
-Quick Update Site [build guide](http://help.eclipse.org/kepler/index.jsp).
+Quick Update Site [build guide](Building-an-Emacs--Update-Site).
