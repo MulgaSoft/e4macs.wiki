@@ -1,4 +1,3 @@
-
 1. Open site.xml in the Update Site project (e.g. Emacs+Update):
 ![Update Site View] (images/building/UpdateSiteMap.png)
 1. Click Synchronize
@@ -10,7 +9,7 @@ For more information then you will ever need, see the Plug-in Development sectio
 
 ## Rebuilding after making changes
 
-1. For each module there is a corresponding Feature project (e.g. Emacs+ and Emacs+Project).  After making changes to the module, increment their version numbers (during development you can use a number after the service number [e.g. 4.0.0.xx] until ready to release when the appropriate minor or service number should be incremented using the [Eclipse version numbering guidelines](http://wiki.eclipse.org/Version_Numbering)).
+1. For each module there is a corresponding Feature project (e.g. Emacs+ and Emacs+Feature).  After making changes to the module, increment their version numbers (during development you can use a number after the service number [e.g. 4.0.0.xx] until ready to release when the appropriate minor or service number should be incremented using the [Eclipse version numbering guidelines](http://wiki.eclipse.org/Version_Numbering)).
 1. In the Update Site remove the old version of the feature, and add the new.
 1. Proceed as in the previous section.
 
