@@ -1,3 +1,4 @@
 * [For Those Impatient With Details](For-Those-Impatient-With-Details)
 * [General Information](General-Information)
 * Quick Update Site [build guide](Building-an--Update-Site).
+* Support Emacs+ [via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=Y9H4QH94S45VY&lc=US&item_name=Emacs%2b&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
