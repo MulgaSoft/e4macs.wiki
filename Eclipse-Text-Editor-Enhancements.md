@@ -3,13 +3,12 @@
 <details><summary><b>Command Execution Commands</b></summary>
 
   - **Execute Extended Command** (_**Alt-X**_) _aka **Meta X**_:  Reads a command name from the minibuffer (with completion & wildcards) and executes it.  The status area is used as the minibuffer.  Entering `<TAB>` or `<SPACE>` in the minibuffer displays the set of possible completions in a pop-up.  As with most minibuffer commands in Emacs+, a history ring buffer is available with _**Meta-X**_. Command names follow the Emacs convention of words separated by hyphens (in the case of multiple commands with the same name - see Category below - a number is appended to make the name unique).  The set of commands available in a particular context is determined by:
-
-    the current editor
-    the selection state (for some commands)
-    the set of command categories in force
-    commands must have a handler and be enabled
-    commands must not have any required arguments
-    (NB: Many useful editing commands obtain the selected text once the command is invoked, not as an argument.)
+    - the current editor
+    - the selection state (for some commands)
+    - the set of command categories in force
+    - commands must have a handler and be enabled
+    - commands must not have any required arguments\
+    (_NB: Many useful editing commands obtain the selected text once the command is invoked, not as an argument._)
 
 Not all commands that the Eclipse command service makes available at a given point necessarily have an effect.
 
