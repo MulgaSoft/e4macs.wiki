@@ -1,4 +1,4 @@
-## Commands and Command Execution
+## Commands and their Execution
 **Emacs+** provides the ability to execute an arbitrary Eclipse command from the keyboard. The status area is used as the minibuffer in a way similar to incremental find.  Command completion is available. 
 <details><summary><b>Command Execution Commands</b></summary>
 
@@ -17,7 +17,6 @@ The wildcard characters are __\*__ and **?** and have their usual meaning:
     - __\*__ any character zero or more times
     - __?__ any character once
 
-
 * **Mouse** - The completions pop-up provides hover text for each command.  Double clicking on a command invokes it.
 * **Command Categories** - In Eclipse, commands are associated with categories.  In the context of text editing some categories are more useful than others.  _**Meta-X**_ uses an initial set of Eclipse categories which is configurable on the preference page.  If you have loaded additional plugins that you want access to via _**Meta-X**_, be sure to include their category in your category set.  In cases where multiple categories provide commands with the same name, the unique identifier, along with any provided documentation, can be determined using the hover text or the via the command help.\
-To enable _**Meta-X**_ execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in this list.  If it is not, select New and add it from the category list pop-up.</details>
+To enable _**Meta-X**_ execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in this list.  If it is not, select _New_ and add it from the category list pop-up.</details>
