@@ -1,6 +1,7 @@
 # Emacs+ Documentation
 
-* TBD
+* Under Development  
+[Eclipse Text Editor Enhancements](Eclipse-Text-Editor-Enhancements)
 
 # Building Emacs+
 
