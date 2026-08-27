@@ -1,8 +1,7 @@
 # Emacs+ Documentation
 
 * Under Development
-
-[Command Invocation](Command Invocation)
+* [Command Invocation](Command-Invocation)
 
 # Building Emacs+
 
