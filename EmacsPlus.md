@@ -1,7 +1,7 @@
 # Emacs+ Documentation
 
 * Under Development  
-[Eclipse Text Editor Enhancements](Eclipse-Text-Editor-Enhancements)
+[Command Invocation](Command Invocation)
 
 # Building Emacs+
 
