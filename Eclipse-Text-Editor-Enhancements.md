@@ -1,6 +1,6 @@
 ## General Command Information
 
-<details><summary><b>Invoking Commands by their Names</b></summary>
+<details open><summary><b>Invoking Commands by their Names</b></summary>
 
 **Emacs+** provides the ability to execute an arbitrary Eclipse command from the keyboard. The status area is used as the minibuffer in a way similar to incremental find.  Command completion is available.
 
@@ -27,7 +27,7 @@ The wildcard characters are __\*__ and **?** and have their usual meaning:
 **Command Categories** - In Eclipse, commands are associated with categories.  In the context of text editing some categories are more useful than others. Therefore _**Alt-X**_ uses an initial set of Eclipse categories to constrain the entries in the completion pop-up. The set of categories is configurable on the **Emacs+** preference page.  If you have loaded additional plugins that you want access to via _**Alt-X**_, be sure to include their category in your category set. <a name="category-anchor"></a>In cases where multiple categories provide commands with the same name, the unique identifier, along with any provided documentation, can be determined using the hover text or the via the command help.\
 To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in this list.  If it is not, select _New_ and add it from the category list pop-up.</details>
 
-<details><summary><b>Command Arguments</b></summary>
+<details open><summary><b>Command Arguments</b></summary>
 
 * **Universal-Argument** (_**Ctrl-U**_) Reads a numeric argument for the following command.  The universal-argument is applicable to text and most movement and text editing commands.  Note that _**Ctrl-U**_ may be followed by an _**Alt-X**_ `<command>`.
 
@@ -40,8 +40,7 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
   - The **digit-argument** is used as part of the numeric argument for the following command
   - The _**C-\<num\>**_ arguments are available as part of the _**Emacs+ Options**_ feature.  They are not automatically included as they may interfere with other bindings already present in the base Eclipse.
 
-</details>
-<details><summary><b>Repeating Commands</b></summary>
+</details><details open><summary><b>Repeating Commands</b></summary>
 
 * **Repeat** (_**Ctrl-X Z**_): Repeats the most recently executed text editing command.  A repeated command uses the same arguments that were used before (e.g. _**Ctrl-U 20 Ctrl-D**_ deletes 20 characters; calling _**Ctrl-X Z**_ immediately after, will delete 20 more).
 
@@ -49,7 +48,7 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
     - After repeat has been invoked with _**Ctrl-X Z**_, subsequent invocations can be made with _**Z**_ until a non-repeat command is typed.
       \[_NB: As Eclipse does not truly support programmatic dynamic rebinding, there are separate keybindings for the initial and subsequent repeat which can (and must) be changed independently.  The **Z** binding uses the special repeating context._\]
 </details>
-<details><summary><b>Getting Information about Commands and their Bindings</b></summary>
+<details open><summary><b>Getting Information about Commands and their Bindings</b></summary>
 
 The following commands display their results in a Console window (except where noted). The optional bindings are present when the _**Emacs+ Options**_ feature is installed.
 * **Apropos Command** (_Optional binding - **Ctrl-H A**_): Reads a string from the minibuffer and displays list of matching commands.
