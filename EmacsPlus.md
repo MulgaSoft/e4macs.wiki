@@ -1,6 +1,7 @@
 # Emacs+ Documentation
 
-* Under Development  
+* Under Development
+
 [Command Invocation](Command Invocation)
 
 # Building Emacs+
