@@ -1,8 +1,7 @@
 # Emacs+ Documentation
 
 * Under Development
-* [Installing Emacs+](Installation)
-* [Enabling Emacs+](Enabling-the-Key-Bindings)
+* [Install and Enable Emacs+](Enabling-the-Key-Bindings)
 * [Command Invocation](Command-Invocation)
 
 # Building Emacs+
