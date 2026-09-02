@@ -4,7 +4,7 @@
 
 **Emacs+** provides the ability to execute an arbitrary Eclipse command from the keyboard. The status area is used as the minibuffer in a way similar to incremental find.  Command completion is available.
 
-* **Execute Extended Command** (_**Alt-X**_) _aka **Meta-X**_:  Reads a command name from the minibuffer (with completion & wildcards) and executes it.  The status area is used as the minibuffer.  Entering `<TAB>` or `<SPACE>` in the minibuffer displays the set of possible completions in a pop-up.  As with most minibuffer commands in Emacs+, a history ring buffer is available with _**Alt-X**_. Command names follow the Emacs convention of words separated by hyphens (in the case of multiple commands with the same name - [see below](#category-anchor) - a number is appended to make the name unique).
+* **Execute Extended Command** (_**Alt-X**_) _aka **Meta-X**_:  Reads a command name from the minibuffer (with completion & wildcards) and executes it.  The status area is used as the minibuffer.  Entering `<TAB>` or `<SPACE>` in the minibuffer displays the set of possible completions in a pop-up.  As with most minibuffer commands in Emacs+, a history ring buffer is available with _**Alt-X**_. Command names follow the Emacs convention of words separated by hyphens (in the case of multiple commands with the same name - [see Command Categories](#category-anchor) - a number is appended to make the name unique).
   - The set of commands available in a particular context is determined by:
     - the current editor
     - the selection state (for some commands)
@@ -24,8 +24,11 @@ The wildcard characters are __\*__ and **?** and have their usual meaning:
   * **Mouse** - The completions pop-up provides hover text for each command.  Double clicking on a command invokes it.
   * **Searching for a Command** - (_**Ctrl-S**_, _**Ctrl-R**_): When in execute-extended-command, entering _**Ctrl-S**_ or _**Ctrl-R**_ will enter _i-search mode_.  Characters entered will be searched for within the buffer list and the first (or last) match is displayed in the prompt area.  A subsequent _**Ctrl-S**_ or _**Ctrl-R**_ will display the next (or previous) match in the list.  `<CR>` will execute the command currently displayed in the prompt area and exit execute-extended-command.  Select _**Ctrl-**_ to exit _i-search mode_.
 
-**Command Categories** - In Eclipse, commands are associated with categories.  In the context of text editing some categories are more useful than others. Therefore _**Alt-X**_ uses an initial set of Eclipse categories to constrain the entries in the completion pop-up. The set of categories is configurable on the **Emacs+** preference page.  If you have loaded additional plugins that you want access to via _**Alt-X**_, be sure to include their category in your category set. <a name="category-anchor"></a>In cases where multiple categories provide commands with the same name, the unique identifier, along with any provided documentation, can be determined using the hover text or the via the command help.\
-To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in this list.  If it is not, select _New_ and add it from the category list pop-up.</details>
+**Command Categories** - In Eclipse, commands are associated with categories.<a name="category-anchor"></a>  In the context of text editing some categories are more useful than others. Therefore _**Alt-X**_ uses an initial set of Eclipse categories to constrain the entries in the completion pop-up. The set of categories is configurable on the **Emacs+** preference page.  If you have loaded additional plugins that you want access to via _**Alt-X**_, be sure to include their category in your category set.  
+\
+In cases where multiple categories provide commands with the same name, the unique identifier, along with any provided documentation, can be determined using the hover text or via the command help.  
+\
+To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in this list.  If it is not, select _`New`_ and add it from the category list pop-up.</details>
 
 <details open><summary><b>Command Arguments</b></summary>
 
