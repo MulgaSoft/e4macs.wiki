@@ -3,6 +3,11 @@
 * Under Development
 * [Install and Enable Emacs+](Install-and-Enable)
 * [Command Invocation](Command-Invocation)
+* [Common Editing Commands](Commom-Editing-Commands)
+* [Advanced and Extended Commands](Advanced-and-Extended-Commands)
+* [Window Navigation](Window-Navigation)
+* [Miscellaneous](Miscellaneous)  
+* [Optional Features](Optional-Features)
 
 # Building Emacs+
 
