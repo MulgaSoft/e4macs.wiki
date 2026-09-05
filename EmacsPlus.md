@@ -1,4 +1,4 @@
-# Emacs+ Documentation
+# [Emacs+](http://xkcd.com/378) Documentation
 
 * Under Development
 * [Install and Enable Emacs+](Install-and-Enable)
