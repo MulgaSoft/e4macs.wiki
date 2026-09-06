@@ -84,7 +84,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
 </details>
 
 
-<details open><summary><b>Search and Replace</b></summary>
+<details><summary><b>Search and Replace</b></summary>
 
 Enhances the incremental search commands and adds additional search and replace commands. Each search command has a history list (implemented as a ring buffer) traversed by **Alt-DOWN_ARROW** and **Alt-UP_ARROW**.
 - **I-Search forward** (_**Ctrl-S**_) - Incremental search forward
