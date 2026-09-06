@@ -82,3 +82,41 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
   - Corrects Eclipse semantics
 
 </details>
+
+
+<details open><summary><b>Search and Replace</b></summary>
+
+Enhances the incremental search commands and adds additional search and replace commands. Each search command has a history list (implemented as a ring buffer) traversed by **Alt-DOWN_ARROW** and **Alt-UP_ARROW**.
+- **I-Search forward** (_**Ctrl-S**_) - Incremental search forward
+- **Regexp I-Search forward** (_**Ctrl-Alt-S**_) - Incremental search forward for a regular expression.
+- **I-Search backward** (_**Ctrl-R**_) - Incremental search backward
+- **Regexp I-Search backward** (_**Ctrl-Alt-R**_) - Incremental search backward for a regular expression.  
+  - **Alt-C** - Toggle the case sensitivity of the i-search
+  - Wrapped searches are denoted by an asterisk in the command prompt.
+  - The following sub-commands subcommands are supported on the search or query string:
+    - **Ctrl-W** - Yanks the next word from the buffer onto end of the search string and search for result
+    - **Ctrl-Y** - Yanks the rest of line onto the end of the search string and search for result
+    - **Alt-Y** - Yanks the last killed text onto end of the search string and search for result
+    - **Ctrl-Alt-W** - Delete one character from the end of the search string and search for result
+    - **Ctrl-Alt-Y** - Yank one character from current position and search for result
+    - **Ctrl-Q** - Quotes a control character to search for it.
+    - **Ctrl-J** - Adds an end of line for matching
+    - **Ctrl-G** - While searching or when search has failed cancels the input back to what has been found successfully.
+    - **Ctrl-G** - When search is successful aborts and moves back to the starting point.
+- **Replacement Commands** - These differ from Emacs behavior by incrementally searching for the search-string as in I-Search
+  - If GNU-style yank preference is set (default) then **Ctrl-Y** and **Alt-Y** will yank and yank-pop respectively onto search string
+- **replace-string** (_**unbound**_) - Replace occurrences of search-string after point with replacement string.
+- **replace-regexp** (_**unbound**_) - Replace occurrences of (regular expression) search-string after starting point with (substitution expression) replacement string.
+- **Query-Replace** (_**Alt-%**_) - Replace some occurrences of query-string after starting point with replacement-string.
+- **Query-Replace-Regexp** (_**Ctrl-Alt-%**_) - Replace some occurrences of (regular expression) query-string after starting point with (substitution expression) replacement string.
+  - As each match is found, the user must type a character saying what to do with it.  Supported characters are:
+    - `<SPACE>` or y to replace one match
+    - `<DEL>` or n to skip to next
+    - `<RET>` or q to exit
+    - **.** (period) to replace one match and exit
+    - **,** (comma) to replace one match but not move point immediately
+    - **!** (bang) to replace all remaining matches with no more questions
+
+Replace commands preserve case in each match if search-string has no uppercase letters. (Preserving case means that if the string matched is all caps, or capitalized, then its replacement is uppercased or capitalized.)
+
+</details>
