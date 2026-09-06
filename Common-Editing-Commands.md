@@ -33,6 +33,29 @@ Also, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may 
 
 </details>
 
+<details><summary><b>Kill Ring</b></summary>
+
+The _kill ring_ expands the ability to retrieve killed text in the Eclipse text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
+
+- **Yank** (_**Ctrl-Y**_):  Insert the last stretch of killed text
+  - If called with Ctrl-U then restore the text from the kill ring, counting back from the most recent as 1
+- **Yank-Pop** (_**Alt-Y**_): Replace a just-yanked stretch of killed text with a different stretch
+- **Append Next Kill** (_**Ctrl-Alt-W**_): If the following command is a kill command, append its text to the last killed text instead of starting a new entry on the kill ring
+- **Rotate Yank Pointer** (_**Ctrl-Alt-Y**_): Rotate the yank pointer in the kill ring - displays a hint in the status bar
+- **Browse Kill Ring** (_**unbound**_): Browse the kill ring in the **Emacs+** console window.  The background is highlighted on alternate entries.
+  - When the auto browse preference is checked, browse the kill ring on a Yank Pop when not preceded by a Yank
+  - Supports the sub-commands:
+      - **i** - insert
+      - **y** - insert
+      - `<SPACE>` - insert
+      - `<RET>` - insert and quit** (activate text editor)
+      - **n** - next entry
+      - **p** - previous entry
+      - **g** - refresh kill ring display
+      - **q** - quit (activate text editor)
+      - **U** - undo last operation in the text editor
+</details>
+
 <details><summary><b>Mark Rings</b></summary>
 
 When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed onto the buffer-local _mark ring_.  Each buffer remembers up to sixteen previous locations of the _mark_.  Each time a buffer is visited (or re-visited), the first _mark_ that is set is added to the global _mark ring_ (which also has a length of sixteen) as long as the entry at the top of the global _mark ring_ is not from the same buffer. Several commands allow you to set _marks_ and move between _marks_ both locally and globally.
@@ -49,6 +72,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
 <details><summary><b>Text Selection</b></summary>
 
 **Emacs+** treats text selection as if _transient-mark-mode_ is always enabled. It modifies the motion keys (including: _**C-f, C-b, M-f, M-b, C-n, C-p, C-a, C-e, M-<, M->,**_ etc.) to extend the current selection when adjacent to an active selection or activated _mark_.
+- **Set Mark Command** (_**Ctrl-SPACE**_): Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
 - **Mark Paragraph** (_**Alt-H**_): Select forward one paragraph
 - **Mark Word** (_**Alt-@**_): Select forward one word
 - **Mark Sexp** (_**Ctrl-Alt-SPACE**_): Select forward one sexp (balanced expression)
