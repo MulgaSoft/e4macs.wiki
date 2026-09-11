@@ -31,14 +31,6 @@ Also, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may 
 - **Hl Line Mode** - (_**unbound**_): Toggle mode that highlights the line about the buffer's point in all buffers globally
 - **Global Whitespace Mode** - (_**unbound**_): Toggle display of whitespace in the buffer
 </details>
-<details><summary><b>Undo/Redo</b></summary>
-
-Enhance the Eclipse **Undo** operation to (partially) mimic the Emacs linkage of undo/redo.  When performing one or more undo commands any non-edit command, other than an undo command, breaks the sequence of undo commands.  Starting from that moment, the entire sequence of undo commands just performed acts as if placed onto the undo stack (i.e. they will be redone in sequence on subsequent undo commands).  Thus, you can redo changes you have undone by typing _**Ctrl-F**_ or any other command that has no important effect, and then using the undo command(s).  Note, however, that unlike Emacs, as soon as the document is altered other than by an undo/redo command, the redo stack is discarded (as shocking as this discard may sound, this is the normal Eclipse behavior).
- - **Undo+** (_**Ctrl-/**_, _**Ctrl-\_**_, _**Ctrl-X U**_): Undo some previous change(s)
-   - Enabled when the _Emacs-style undo_ preference is set (_default_) otherwise acts just as the unmodified Eclipse undo command
-
-
-</details>
 
 <details><summary><b>Search and Replace</b></summary>
 
