@@ -129,16 +129,13 @@ Replace commands preserve case in each match if search-string has no uppercase l
 
 <details><summary><b>Transpositions</b></summary>
 
-All the transposition commands support negative _**Ctrl-U**_ to transpose in the opposite direction and _**Ctrl+U 0**_ to transpose their elements between point and mark (except for _**Ctrl-T**_).
+All the transposition commands support negative _**Ctrl-U**_ to transpose in the opposite direction. And all (except for _**Ctrl-T**_) support _**Ctrl+U 0**_ to transpose their elements between point and mark.
 - Transpose Characters (_**Ctrl-T**_):  Interchange characters around point
   - When point is at the end of a line, and _**Ctrl-T**_ is invoked without argument, it exchanges the previous two characters.
-  - NB: the key binding for Transpose Characters, (_**Ctrl-T**_), overrides the open quick type hierarchy (rebound to Ctrl-[ if the optional binding feature is installed)
+  - NB: the key binding for Transpose Characters, (_**Ctrl-T**_) overrides the Eclipse command _open hierarchy_ (which is rebound to _**Ctrl-[**_).
 - Transpose Words (_**Alt-T**_): Interchange words around point, leaving point at end of them.
 - Transpose Lines (_**Ctrl-X**_, _**Ctrl-T**_): Exchange current line and previous line, leaving point after both.
 - Transpose Balanced Expressions (_**Ctrl-Alt-T**_): Interchange balanced expressions around point, leaving point at end of them.
 - Transpose Paragraphs: (_**unbound**_) Interchange paragraphs around point, leaving point at the end of them.
-  - If called with positive _**Ctrl-U**_, moves the current paragraph forwards
-  - If called with negative _**Ctrl-U**_ moves it backwards.
-  - If called with _**Ctrl-U 0**_, exchanges the current paragraph with the one containing the mark.
 
 </details>
