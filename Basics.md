@@ -3,6 +3,15 @@
 
 Also, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
 
+<details><summary><b>Repositioning the Buffer</b></summary>
+
+- **Recenter Top Bottom** - (_**Ctrl-L**_): Enhance Eclipse recenter to move current line to window center, top, and bottom, successively.
+  - With no prefix argument, the first call redraws the frame and centers point vertically within the window.  Successive calls scroll the window, placing point on the top, bottom,  and middle consecutively.
+  - If called with _**Ctrl-U**_, move current line to window-line specified by the argument.
+- **Reposition Window** - (_**Ctrl-Alt-L**_): Make the current definition visible (if possible, depending on the editor type).
+  - If called with _**Ctrl-U**_, move point to the beginning of the definition.
+
+</details>
 <details><summary><b>Kill Ring</b></summary>
 
 The _kill ring_ expands the ability to retrieve killed text in the Eclipse text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
