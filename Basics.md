@@ -1,3 +1,8 @@
+
+**Emacs+** is a child key scheme of the Eclipse provided **Emacs** scheme (which implements a number of the most basic movement and editing commands and their bindings).  In general, only commands that are new to or extended in **Emacs+** are documented here.  
+
+Also, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
+
 <details><summary><b>Kill Ring</b></summary>
 
 The _kill ring_ expands the ability to retrieve killed text in the Eclipse text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
@@ -45,5 +50,13 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
   - Corrects Eclipse semantics of Select All
 - **Keyboard Quit** (_**Ctrl-G**_):  deactivate the current selection (does not change _point_ or _mark_)
   - Corrects Eclipse semantics
+
+</details>
+<details><summary><b>Undo/Redo</b></summary>
+
+Enhance the Eclipse **Undo** operation to (partially) mimic the Emacs linkage of undo/redo.  When performing one or more undo commands any non-edit command, other than an undo command, breaks the sequence of undo commands.  Starting from that moment, the entire sequence of undo commands just performed acts as if placed onto the undo stack (i.e. they will be redone in sequence on subsequent undo commands).  Thus, you can redo changes you have undone by typing _**Ctrl-F**_ or any other command that has no important effect, and then using the undo command(s).  Note, however, that unlike Emacs, as soon as the document is altered other than by an undo/redo command, the redo stack is discarded (as shocking as this discard may sound, this is the normal Eclipse behavior).
+ - **Undo+** (_**Ctrl-/**_, _**Ctrl-\_**_, _**Ctrl-X U**_): Undo some previous change(s)
+   - Enabled when the _Emacs-style undo_ preference is set (_default_) otherwise acts just as the unmodified Eclipse undo command
+
 
 </details>
