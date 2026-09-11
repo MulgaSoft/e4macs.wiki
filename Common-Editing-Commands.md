@@ -10,11 +10,6 @@
 - **Goto Char** - (_**unbound**_): Move point to specified character position
 - **Goto Line** - (_**Alt-G**_): Goto line, counting from line 1 at beginning of buffer.
   - Move point in the current buffer, and leave mark at the previous position.
-- **Recenter Top Bottom** - (_**Ctrl-L**_): Enhance Eclipse recenter to move current line to window center, top, and bottom, successively.
-  - With no prefix argument, the first call redraws the frame and centers point vertically within the window.  Successive calls scroll the window, placing point on the top, bottom,  and middle consecutively.
-  - If called with _**Ctrl-U**_, move current line to window-line universal argument.
-- **Reposition Window** - (_**Ctrl-Alt-L**_): Make the current definition visible (if possible, depending on the editor type).
-  - If called with _**Ctrl-U**_, move point to the beginning of the definition.
 - **Count Lines Buffer** - (_**Ctrl-X L**_):  Print number of lines in current buffer, and how many are before or after point
 - **Count Lines Region** - (_**Alt-=**_):  Print number of lines and characters in the region
 - **Count Matches** - (_**unbound**_):  Print and return number of matches for REGEXP following point
@@ -47,7 +42,7 @@ Enhances the incremental search commands and adds additional search and replace 
     - **Ctrl-J** - Adds an end of line for matching
     - **Ctrl-G** - While searching or when search has failed cancels the input back to what has been found successfully.
     - **Ctrl-G** - When search is successful aborts and moves back to the starting point.
-- **Replacement Commands** - These differ from Emacs behavior by incrementally searching for the search-string as in I-Search
+- **Replacement Commands** - These differ from Emacs behavior by incrementally searching for the search-string as in the Search commands
   - If GNU-style yank preference is set (default) then **Ctrl-Y** and **Alt-Y** will yank and yank-pop respectively onto search string
 - **replace-string** (_**unbound**_) - Replace occurrences of search-string after point with replacement string.
 - **replace-regexp** (_**unbound**_) - Replace occurrences of (regular expression) search-string after starting point with (substitution expression) replacement string.
