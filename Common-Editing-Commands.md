@@ -1,9 +1,5 @@
 ## Buffer Editing Commands
 
-**Emacs+** is a child key scheme of the Eclipse provided **Emacs** scheme (which implements a number of the most basic movement and editing commands and their bindings).  In general, only commands that are new to or extended in **Emacs+** are documented here.  
-
-Also, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
-
 <details><summary><b>Line and Character Commands</b></summary>
 
 - **Forward block of lines** - (_**unbound**_): Move down _n_ lines (default 6)
