@@ -132,10 +132,31 @@ Replace commands preserve case in each match if search-string has no uppercase l
 All the transposition commands support negative _**Ctrl-U**_ to transpose in the opposite direction. And all (except for _**Ctrl-T**_) support _**Ctrl+U 0**_ to transpose their elements between point and mark.
 - Transpose Characters (_**Ctrl-T**_):  Interchange characters around point
   - When point is at the end of a line, and _**Ctrl-T**_ is invoked without argument, it exchanges the previous two characters.
-  - NB: the key binding for Transpose Characters, (_**Ctrl-T**_) overrides the Eclipse command _open hierarchy_ (which is rebound to _**Ctrl-[**_).
+  - _NB_: the key binding for Transpose Characters, (_**Ctrl-T**_) overrides the Eclipse command _open hierarchy_ (which is rebound to _**Ctrl-[**_).
 - Transpose Words (_**Alt-T**_): Interchange words around point, leaving point at end of them.
 - Transpose Lines (_**Ctrl-X**_, _**Ctrl-T**_): Exchange current line and previous line, leaving point after both.
 - Transpose Balanced Expressions (_**Ctrl-Alt-T**_): Interchange balanced expressions around point, leaving point at end of them.
 - Transpose Paragraphs: (_**unbound**_) Interchange paragraphs around point, leaving point at the end of them.
+
+</details>
+
+<details><summary><b>Case Conversion</b></summary>
+
+All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) to case convert the immediately preceding word without moving the cursor.
+- Capitalize (_**Alt-C**_): Capitalize the selected region or the following word
+- Lowercase (_**Alt-L**_): Lower case the selected region or the following word
+- Uppercase (_**Alt-U**_): Upper case the selected region or the following word
+
+</details>
+
+<details><summary><b>Paragraph Commands</b></summary>
+
+- Forward paragraph (_**Alt-}**_): Move forward to end of paragraph
+- Backward paragraph (_**Alt-{**_): Move backward to start of paragraph
+- Mark Paragraph (_**Alt-H**_): Select forward one paragraph
+- Transpose Paragraphs (_**unbound**_): Interchange the current paragraph with the next one
+  - If called with positive _**Ctrl-U**_, moves the current paragraph forwards
+  - If called with negative _**Ctrl-U**_, moves it backwards.
+  - If called with _**Ctrl-U 0**_, exchanges the current paragraph with the one containing the mark.
 
 </details>
