@@ -1,6 +1,6 @@
 ## General Command Information
 
-<details open><summary><b>Invoking Commands by their Names</b></summary>
+<details><summary><b>Invoking Commands by their Names</b></summary>
 
 **Emacs+** provides the ability to execute an arbitrary Eclipse command from the keyboard. The status area is used as the minibuffer in a way similar to incremental find.  Command completion is available.
 
@@ -30,7 +30,7 @@ In cases where multiple categories provide commands with the same name, the uniq
 \
 To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in this list.  If it is not, select _`New`_ and add it from the category list pop-up.</details>
 
-<details open><summary><b>Command Arguments</b></summary>
+<details><summary><b>Command Arguments</b></summary>
 
 * **Universal-Argument** (_**Ctrl-U**_) Reads a numeric argument for the following command.  The universal-argument is applicable to text and most movement and text editing commands.  Note that _**Ctrl-U**_ may be followed by an _**Alt-X**_ `<command>`.
 
@@ -43,7 +43,8 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
   - The **digit-argument** is used as part of the numeric argument for the following command
   - The _**C-\<num\>**_ arguments are available as part of the _**Emacs+ Options**_ feature.  They are not automatically included as they may interfere with other bindings already present in the base Eclipse.
 
-</details><details open><summary><b>Repeating Commands</b></summary>
+</details>
+<details><summary><b>Repeating Commands</b></summary>
 
 * **Repeat** (_**Ctrl-X Z**_): Repeats the most recently executed text editing command.  A repeated command uses the same arguments that were used before (e.g. _**Ctrl-U 20 Ctrl-D**_ deletes 20 characters; calling _**Ctrl-X Z**_ immediately after, will delete 20 more).
 
@@ -51,7 +52,8 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
     - After repeat has been invoked with _**Ctrl-X Z**_, subsequent invocations can be made with _**Z**_ until a non-repeat command is typed.
       \[_NB: As Eclipse does not truly support programmatic dynamic rebinding, there are separate keybindings for the initial and subsequent repeat which can (and must) be changed independently.  The **Z** binding uses the special repeating context._\]
 </details>
-<details open><summary><b>Getting Information about Commands and their Bindings</b></summary>
+<details>
+<summary><b>Getting Information about Commands and their Bindings</b></summary>
 
 The following commands display their results in a Console window (except where noted). The optional bindings are present when the _**Emacs+ Options**_ feature is installed.
 * **Apropos Command** (_Optional binding - **Ctrl-H A**_): Reads a string from the minibuffer and displays list of matching commands.
