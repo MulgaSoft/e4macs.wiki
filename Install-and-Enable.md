@@ -8,3 +8,11 @@ Once you have installed the **Emacs+** plugin, open the Eclipse _Preferences..._
 <p align="center">
 <img width="819" height="654" alt="image" src="https://github.com/user-attachments/assets/e5042628-f5b8-4580-9890-c6be0a5d5a98" />
 </P>
+
+<div align="left">
+
+  [◀️ Previous Page](EmacsPlus) 
+<img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" />
+  [Next Page ▶️](Basics)
+
+</div>
