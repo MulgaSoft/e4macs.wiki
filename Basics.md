@@ -69,3 +69,10 @@ Enhance the Eclipse **Undo** operation to (partially) mimic the Emacs linkage of
 
 
 </details>
+<div align="left">
+
+  [◀️ Previous Page](Install-and-Enable) 
+<img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" />
+  [Next Page ▶️](Command-Invocation)
+
+</div>
