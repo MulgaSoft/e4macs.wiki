@@ -125,17 +125,20 @@ All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) 
 
 </details>
 
+<div align="center">
 <table width="100%">
   <tr>
     <td align="left"><a href="p../Command-Invocation">◀️ Previous</a></td>
-    <td align="center"><a href="p../Command-Invocation">◀️ Previous</a></td>
+    <td align="center"><img src="" alt="Screenshot"></img></td>
     <td align="right"><a href="../Common-Editing-Commands">Next ▶️</a></td>
   </tr>
 </table>
+</div>
+
 <div align="center">
   
-  [◀️ Previous Page](Command-Invocation) | ![MulgaSoft.htm](https://github.com/user-attachments/files/32708638/MulgaSoft.htm) | [Next Page ▶️](Advanced-and-Extended-Commands)
+  [◀️ Previous Page](Command-Invocation) |  | [Next Page ▶️](Advanced-and-Extended-Commands)
 
 </div>
-|[Previous](../Command-Invocation)  |       ![MulgaSoft.htm](https://github.com/user-attachments/files/32708638/MulgaSoft.htm)             |[Next](../Common-Editing-Commands) |
+|[Previous](../Command-Invocation)  |                   |[Next](../Common-Editing-Commands) |
 |:---                         |                    |        ---:|
