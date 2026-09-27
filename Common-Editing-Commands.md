@@ -137,5 +137,5 @@ All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) 
   [◀️ Previous Page](Command-Invocation) | ![MulgaSoft.htm](https://github.com/user-attachments/files/32708638/MulgaSoft.htm) | [Next Page ▶️](Advanced-and-Extended-Commands)
 
 </div>
-|[Previous](../Command-Invocation)  |                    |[Next](../Common-Editing-Commands) |
+|[Previous](../Command-Invocation)  |       ![MulgaSoft.htm](https://github.com/user-attachments/files/32708638/MulgaSoft.htm)             |[Next](../Common-Editing-Commands) |
 |:---                         |                    |        ---:|
