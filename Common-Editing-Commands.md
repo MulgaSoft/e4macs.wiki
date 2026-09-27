@@ -23,6 +23,22 @@
 - **Global Whitespace Mode** - (_**unbound**_): Toggle display of whitespace in the buffer
 </details>
 
+<details><summary><b>Line Sorting</b></summary>
+
+The _Sort_ commands can be called with an argument to affect their behavior.
+- Sort Lines (_**unbound**_): Sort lines in region alphabetically
+  - Ignores initial spacing on each line
+  - If called with an argument, sort in descending order
+- Sort Fields (_**unbound**_): Sort lines in region lexicographically by the _ARGth_ field (default 1) of each line.
+  - Fields are separated by whitespace and numbered from 1 up.
+  - If called with a negative argument, sorts by the _ARGth_ field counted from the right.
+- Sort Numeric Fields (_**unbound**_): Sort lines in region numerically by the _ARGth_ field of each line.
+  - The field may begin with "0x" or "0" for hexadecimal and octal values
+- Sort Fold Case (_**unbound**_): Toggle whether alphabetic case affects the sort order.
+  - If called with an argument, show current value without changing it
+- Reverse Region (_**unbound**_): Reverse the order of lines in a region
+</details>
+
 <details><summary><b>Search and Replace</b></summary>
 
 Enhances the incremental search commands and adds additional search and replace commands. Each search command has a history list (implemented as a ring buffer) traversed by **Alt-DOWN_ARROW** and **Alt-UP_ARROW**.
@@ -91,5 +107,20 @@ All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) 
   - If called with positive _**Ctrl-U**_, moves the current paragraph forwards
   - If called with negative _**Ctrl-U**_, moves it backwards.
   - If called with _**Ctrl-U 0**_, exchanges the current paragraph with the one containing the mark.
+
+</details>
+
+<details><summary><b>Space Handling</b></summary>
+
+- Back To Indent (_**Alt-M**_): Move point to first non-whitespace character on the line
+- Delete Blank Lines (_**Ctrl-X Ctrl-O**_):
+  - On blank line, delete all surrounding blank lines, leaving just one
+  - On isolated blank line, delete that one
+  - On non-blank line, delete any immediately following blank lines
+- Delete Horizontal Space (_**Alt-\**_): Delete all tabs and spaces from around the cursor
+- Just One Space (_**Alt-SPACE**_): Delete all spaces and tabs around the cursor, leaving one space
+- Split Line (_**Ctrl-Alt-O**_): Split current line, moving portion beyond point vertically down
+- Join Line, Delete Indentation (_**Alt-^**_): Join this line to previous line and fix up whitespace at join
+  - If called with _**Ctrl-U**_, then join to the following line
 
 </details>
