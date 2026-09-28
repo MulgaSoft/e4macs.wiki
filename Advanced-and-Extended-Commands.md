@@ -15,5 +15,5 @@ These commands deal with _balanced expressions_ , also called _s-expressions_ or
 </details>
 
 
-  [◀️ Common Commands](Common-Editing-Commands) &nbsp;&nbsp; <img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" /> &nbsp;&nbsp;
+  [◀️ Editing Commands](Common-Editing-Commands) &nbsp;&nbsp; <img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" /> &nbsp;&nbsp;
   [Window Navigation ▶️](Window-Navigation)
