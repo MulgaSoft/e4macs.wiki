@@ -13,6 +13,6 @@ These commands deal with _balanced expressions_ , also called _s-expressions_ or
   - With a negative argument, the command moves forward and up one or more levels
 
 </details>
-
+<br>
 
   [◀️ Common Commands](Common-Editing-Commands) &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus)  &nbsp;&nbsp; [Window Navigation ▶️](Window-Navigation)
