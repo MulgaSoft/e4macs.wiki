@@ -128,6 +128,6 @@ All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) 
 <div align="left">
 
   [◀️ Invocation](Command-Invocation) 
- &nbsp;&nbsp; <img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" /> &nbsp;&nbsp;  [Advanced Commands ▶️](Advanced-and-Extended-Commands)
+ &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus) &nbsp;&nbsp;  [Advanced Commands ▶️](Advanced-and-Extended-Commands)
 
 </div>
