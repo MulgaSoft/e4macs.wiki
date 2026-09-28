@@ -69,7 +69,7 @@ The following commands display their results in a Console window (except where n
 </details>
 <div align="left">
 
-  [◀️ Previous Page](Basics)
+  [◀️ Basics](Basics)
 <img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" />
-  [Next Page ▶️](Common-Editing-Commands)
+  [Common Commands ▶️](Common-Editing-Commands)
 </div>
