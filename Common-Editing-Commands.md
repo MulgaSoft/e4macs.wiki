@@ -127,8 +127,8 @@ All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) 
 
 <div align="left">
 
-  [◀️ Previous Page](Command-Invocation) 
+  [◀️ Invocation](Command-Invocation) 
 <img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" />
-  [Next Page ▶️](Advanced-and-Extended-Commands)
+  [Advanced Commands ▶️](Advanced-and-Extended-Commands)
 
 </div>
