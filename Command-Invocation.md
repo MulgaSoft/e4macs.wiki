@@ -70,6 +70,6 @@ The following commands display their results in a Console window (except where n
 <div align="left">
 
   [◀️ Basics](Basics)
-<img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" />
+ &nbsp;&nbsp; <img width="120" height="36" alt="smallest-greymulgasoft" src="https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373" /> &nbsp;&nbsp;
   [Common Commands ▶️](Common-Editing-Commands)
 </div>
