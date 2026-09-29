@@ -53,20 +53,9 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
       \[_NB: As Eclipse does not truly support programmatic dynamic rebinding, there are separate keybindings for the initial and subsequent repeat which can (and must) be changed independently.  The **Z** binding uses the special repeating context._\]
 </details>
 <details>
-<summary><b>Getting Information about Commands and their Bindings</b></summary>
 
-The following commands display their results in a Console window (except where noted). The optional bindings are present when the _**Emacs+ Options**_ feature is installed.
-* **Apropos Command** (_Optional binding - **Ctrl-H A**_): Reads a string from the minibuffer and displays list of matching commands.
-* **Describe Bindings** (_Optional binding - **Ctrl-H B**_): Shows a list of all currently active key bindings and the associated commands.
-* **Describe Key Briefly** (_Optional binding - **Ctrl-H-C**_): Reads a key sequence from the minibuffer and displays the command name in the status bar.
-* **Describe Command** (_Optional bindings - **Ctrl-H D**_, _**Ctrl-H F**_): Reads a command name from the minibuffer and displays information about it.
-* **Describe Key** (_Optional binding - **Ctrl-H K**_): Reads a key sequence from the minibuffer and displays information about the associated command.
-* **Describe Variable** (_Optional binding - **Ctrl-H V**_): Reads an **Emacs+** variable name from the minibuffer and displays information about it.
-* **Emacs+ News** (_Optional binding - **Ctrl-H N**_): Display a history of user visible changes to **Emacs+**.
-* **Where Is Command** (_Optional binding - **Ctrl-H W**_): Reads a command name from the minibuffer and displays just the key-binding information about it.
-* **Describe Help Commands** (Optional binding - _**Ctrl-H ?**_): Provide help about the Emacs+ help commands.
+<br>
 
-</details>
 <div align="left">
 
   [◀️ Basics](Basics)
