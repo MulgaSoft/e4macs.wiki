@@ -44,7 +44,7 @@ For some additional information and caveats see keyboard macros in Emacs+.  [The
 - **View Kbd Macro** (_**Ctrl-X Ctrl-K Ctrl-E**_): View Kbd Macro
   - If called with _**Ctrl-U**_, prompt for named Kbd Macro to view
 
-</summary>
+</details>
 
 <br>
 
