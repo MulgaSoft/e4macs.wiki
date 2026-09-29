@@ -52,7 +52,6 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
     - After repeat has been invoked with _**Ctrl-X Z**_, subsequent invocations can be made with _**Z**_ until a non-repeat command is typed.
       \[_NB: As Eclipse does not truly support programmatic dynamic rebinding, there are separate keybindings for the initial and subsequent repeat which can (and must) be changed independently.  The **Z** binding uses the special repeating context._\]
 </details>
-<details>
 
 <br>
 
