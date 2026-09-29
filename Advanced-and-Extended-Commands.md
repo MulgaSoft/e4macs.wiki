@@ -46,6 +46,29 @@ For some additional information and caveats see keyboard macros in Emacs+.  [The
 
 </details>
 
+<details><summary><b>Tags-like Search</b></summary>
+
+Adapt some of the **Emacs** bindings used by _tags-search_ to Eclipse.  These commands use a subset of the functionality available in Eclipse's **Search Dialog Window**.  They search for the minibuffer string in the Project, current Working Set, or Workspace.  The minibuffer string is pre-populated with the current selection, or next word (if on the same line) and can be edited by the user.
+- Additionally:
+  - When initiating the search, the current location is stored in a ring buffer.  Use _pop-tag-mark_ (_**Alt-\***_) to return this location.
+  - regular expressions may be used in the search string
+  - The binding (_**Alt-,**_) is analogous to _tags-loop-continue_.
+  - _**Alt-C**_ - Toggles the case sensitivity of the search string
+- **Search in Project** (_**Alt-S**_): Search for minibuffer text in the Project
+- **Search in Working Set** (_**Ctrl-U Alt-S**_): Search for minibuffer text in the Current Working Set (or Workspace, if no Working Set)
+- **Search in Workspace** (_**Ctrl-U Ctrl-U Alt-S**_): Search for minibuffer text in the Workspace
+- **Occur** (_**unbound**_): Search for minibuffer text in the current buffer
+- **List Matching Lines** (_**unbound**_): alias for Occur
+
+When focus is in the search results window:
+- **Next** (_**Alt-,**_): Navigate to the next search result
+- **Previous** (_**Ctrl-,**_): Navigate to the previous search result
+
+When focus is in the text editor window:
+- **Pop Tag Mark** (_**Alt-\***_): Pop back to where the last search command was invoked
+
+</details>
+
 <br>
 
 [◀️ Common Commands](Common-Editing-Commands) &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus)  &nbsp;&nbsp; [Window Navigation ▶️](Window-Navigation)
