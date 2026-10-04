@@ -1,5 +1,3 @@
-## General Command Information
-
 <details><summary><b>Invoking Commands by their Names</b></summary>
 
 **Emacs+** provides the ability to execute an arbitrary Eclipse command from the keyboard. The status area is used as the minibuffer in a way similar to incremental find.  Command completion is available.
