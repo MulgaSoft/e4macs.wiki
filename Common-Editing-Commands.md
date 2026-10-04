@@ -1,5 +1,3 @@
-## Buffer Editing Commands
-
 <details><summary><b>Line and Character Commands</b></summary>
 
 - **Forward block of lines** - (_**unbound**_): Move down _n_ lines (default 6)
