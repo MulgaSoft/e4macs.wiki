@@ -71,6 +71,8 @@ Enhance the Eclipse **Undo** operation to (partially) mimic the Emacs linkage of
 </details>
 <div align="left">
 
+<br>
+
   [◀️ Install/Enable](Install-and-Enable) 
  &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus) &nbsp;&nbsp;
  [Command Invocation ▶️](Command-Invocation)
