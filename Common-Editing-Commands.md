@@ -127,6 +127,22 @@ All the case conversion commands support _**Alt--**_ (i.e. _**Alt-`<minus>`**_) 
 
 <div align="left">
 
+<details><summary><b>Indenting and Alignment</b></summary>
+
+Eclipse does not provide a way to reliably determine whether a given editor class has been configured to use tabs or spaces.  Therefore, Emacs+ uses the setting of the default tabs preference setting (_Preferences> General> Editors> Text Editors> Insert spaces for tabs_) to determine the most likely appropriate behavior (_N.B._ different editors use different preferences - or even internal heuristics - when inserting tabs/spaces).
+
+- **Align Regexp** (_**unbound**_): Align the current region using an ad-hoc rule read from the minibuffer.
+  - Prompts for the regexp to align with.  If no prefix _ARG_ was specified, you only need to supply the characters to be lined up and any preceding whitespace is replaced.
+  - If a prefix arg is specified, the full regexp with parenthesized whitespace should be supplied; it will also prompt for which parenthesis group within regexp to modify, the amount of spacing to use, and whether or not to repeat the rule throughout the line.
+- **Indent Rigidly** (_**Ctrl-X TAB**_): Indent all lines starting in the region sideways by _ARG_ columns (default 1)
+  - You can remove all indentation from a region by giving a large negative _ARG_.
+- **Indent For Tab** (_**unbound**_): Indent line or region in the proper way for the current major mode
+  - This command is not bound to `TAB` by default as **Emacs+** tries not to rebind fundamental keys, particularly when a key like `TAB` is overloaded within Eclipse and rebinding may interfere with this overloading (e.g. tabbing through method arguments during content assist).  However, it can be bound to `TAB` on the keys preference page using the dropdown next to the Binding: key field entry. (Ensure that the When: field is set to Editing Text, so that the binding doesn't override the behavior of `TAB` in other contexts.)
+  - The command uses heuristics to invoke the most likely indent command (if one can be found) for a given editor; else inserts tabs (or the equivalent spaces as described below).  It should not be bound to _**Ctrl+I**_, as that will result in a no-op.
+  - If called with _**Ctrl-U**_, then insert tabs or spaces at the beginning of the region and on each following line of the region.
+
+</details>
+
   [◀️ Invocation](Command-Invocation) 
  &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus) &nbsp;&nbsp;  [Advanced Commands ▶️](Advanced-and-Extended-Commands)
 
