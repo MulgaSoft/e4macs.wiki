@@ -18,7 +18,7 @@ As a side effect, since in Eclipse's default binding scheme, _**Ctrl-H**_ is use
   - **Open Search Dialog** (Optional binding _**Ctrl+H S**_): Opens the default Eclipse search dialog window. 
 </details>
 
-<details open><summary><b>Other Optional Bindings</b></summary>
+<details><summary><b>Other Optional Bindings</b></summary>
 
 ### Keyboard Macro Commands ###
 - **Kbd Macro Start** (_**`<F3>`**_): Start the definition of a Kbd Macro
