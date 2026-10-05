@@ -39,7 +39,7 @@ To enable _**Alt-X**_'s execution of a named keyboard macro, the _Emacs+ Keyboar
 
 * **Digit Argument** (_**Alt--, Alt-0, Alt-1, Alt-2, Alt-3, Alt-4, Alt-5, Alt-6, Alt-7, Alt-8, Alt-9, Ctrl-Alt--, Ctrl-Alt-0, Ctrl-Alt-1, Ctrl-Alt-2, Ctrl-Alt-3, Ctrl-Alt-4, Ctrl-Alt-5, Ctrl-Alt-6, Ctrl-Alt-7, Ctrl-Alt-8, Ctrl-Alt-9**_)
   - The **digit-argument** is used as part of the numeric argument for the following command
-  - The _**C-\<num\>**_ arguments are available as part of the _**Emacs+ Options**_ feature.  They are not automatically included as they may interfere with other bindings already present in the base Eclipse.
+  - The _**C-\<num\>**_ arguments are available as part of the [_**Emacs+ Options**_](Optional-Features) feature.  They are not automatically included as they may interfere with other bindings already present in the base Eclipse.
 
 </details>
 <details><summary><b>Repeating Commands</b></summary>
