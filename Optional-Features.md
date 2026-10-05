@@ -13,9 +13,9 @@ The following commands display their results in a Console window (except where n
 * **Emacs+ News** (Optional binding - _**Ctrl-H N**_): Display a history of user visible changes to **Emacs+**.
 * **Where Is Command** (Optional binding - _**Ctrl-H W**_): Reads a command name from the minibuffer and displays just the key-binding information about it.
 * **Describe Help Commands** (Optional binding - _**Ctrl-H ?**_): Provide help about the Emacs+ help commands.
-
 As a side effect, since in Eclipse's default binding scheme, _**Ctrl-H**_ is used to open the search dialog window, that command is rebound to:
-  - **Open Search Dialog** (Optional binding _**Ctrl+H S**_): Opens the default Eclipse search dialog window. 
+- **Open Search Dialog** (Optional binding _**Ctrl+H S**_): Opens the default Eclipse search dialog window. 
+
 </details>
 
 <details><summary><b>Other Optional Bindings</b></summary>
