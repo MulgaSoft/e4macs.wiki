@@ -3,7 +3,7 @@
 
 **Emacs+** uses the Eclipse status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations (e.g. _**Ctrl-Alt-w**_ deletes the last character in the _i-search_ minibuffer).  (Note that there is no cursor in the minibuffer, so editing can be problematic.)  In general _**ESC**_ (or _**ESC ESC**_ when the minibuffer command supports _**ESC n**_ or _**p**_) will exit the minibuffer comand without executing it.
 
-In the editor windows, if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
+In the editor windows, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
 
 <details><summary><b>Repositioning the Buffer</b></summary>
 
