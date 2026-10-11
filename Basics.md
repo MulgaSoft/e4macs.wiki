@@ -1,7 +1,7 @@
 
-**Emacs+** is a child key scheme of the Eclipse provided **Emacs** scheme (which implements a number of the most basic movement and editing commands and their bindings).  In general, only commands that are new to or extended in **Emacs+** are documented here.  
+**Emacs+** is a child key scheme of the Eclipse provided **Emacs** scheme (which adds bindings for a number of the most basic movement and editing commands).  In general, only commands that are new to or extended in **Emacs+** are documented here.  
 
-**Emacs+** uses the Eclipse status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations (e.g. _**Ctrl-Alt-w**_ deletes the last character in the _i-search_ minibuffer).  (Note that there is no cursor in the minibuffer, so editing can be problematic.)  In general _**ESC**_ (or _**ESC ESC**_ when the minibuffer command supports _**ESC n**_ or -**p**_) will exit the minibuffer comand without executing it.
+**Emacs+** uses the Eclipse status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations (e.g. _**Ctrl-Alt-w**_ deletes the last character in the _i-search_ minibuffer).  (Note that there is no cursor in the minibuffer, so editing can be problematic.)  In general _**ESC**_ (or _**ESC ESC**_ when the minibuffer command supports _**ESC n**_ or _**p**_) will exit the minibuffer comand without executing it.
 
 In most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
 
