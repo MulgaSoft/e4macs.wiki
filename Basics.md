@@ -3,6 +3,9 @@
 
 Also, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
 
+**Emacs+** uses the Eclipse status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations (e.g. _**Ctrl-Alt-w**_ in the _i-search_ minibuffer).  (Note that there is no cursor in the minibuffer, so editing can be problematic.)  In general _**ESC**_ (or _**ESC ESC**_ when the minibuffer command supports _**ESC n**_ or -**p**_) will exit the minibuffer comand without executing it.
+
+
 <details><summary><b>Repositioning the Buffer</b></summary>
 
 - **Recenter Top Bottom** - (_**Ctrl-L**_): Enhance Eclipse recenter to move current line to window center, top, and bottom, successively.
