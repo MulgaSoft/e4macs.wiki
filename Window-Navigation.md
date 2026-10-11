@@ -1,4 +1,4 @@
-<details><summary><b>Buffer Commands</b></summary>
+<details><summary><b>Buffer Switching Commands</b></summary>
 
 - **Switch To Buffer** (_**Ctrl-X B**_): Activate current text editor and prompt in the minibuffer for a buffer to which to switch.  Replaces Eclipse version with minibuffer based implementation that provides:
   - Defaulting to the previous editor buffer
