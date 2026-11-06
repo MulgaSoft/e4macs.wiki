@@ -39,7 +39,7 @@ The _Sort_ commands can be called with an argument to affect their behavior.
 
 <details><summary><b>Search and Replace</b></summary>
 
-Enhances the incremental search commands and adds additional search and replace commands. Each search command has a history list (implemented as a ring buffer) traversed by **Alt-DOWN_ARROW** and **Alt-UP_ARROW**.
+Enhances the incremental search commands and adds additional search and replace commands. Each search command has a history list (implemented as a ring buffer) traversed by **Alt-N** and **Alt-P** (or **DOWN_ARROW** and **UP_ARROW**).
 - **I-Search forward** (_**Ctrl-S**_) - Incremental search forward
 - **Regexp I-Search forward** (_**Ctrl-Alt-S**_) - Incremental search forward for a regular expression.
 - **I-Search backward** (_**Ctrl-R**_) - Incremental search backward
