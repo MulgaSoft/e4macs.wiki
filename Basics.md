@@ -1,18 +1,22 @@
 
 **Emacs+** is a child key scheme of the Eclipse provided **Emacs** scheme (which adds bindings for a number of the most basic movement and editing commands).  In general, only commands that are new to or extended in **Emacs+** are documented here.  
 
-**Emacs+** uses the Eclipse status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations (e.g. _**Ctrl-Alt-w**_ deletes the last character in the _i-search_ minibuffer).  (Note that there is no cursor in the minibuffer, so editing can be problematic.)  In general _**ESC**_ (or _**ESC ESC**_ when the minibuffer command supports _**ESC n**_ or _**p**_) will exit the minibuffer comand without executing it.
-
 In the editor windows, in most cases if the command binding starts with _**Alt**_, _**ESC**_ may be used instead. 
 
-<details><summary><b>Repositioning the Buffer</b></summary>
+<details><summary><b>The Minibuffer</b></summary>
 
-- **Recenter Top Bottom** - (_**Ctrl-L**_): Enhance Eclipse recenter to move current line to window center, top, and bottom, successively.
-  - With no prefix argument, the first call redraws the frame and centers point vertically within the window.  Successive calls scroll the window, placing point on the top, bottom,  and middle consecutively.
-  - If called with _**Ctrl-U**_, move current line to window-line specified by the argument.
-- **Reposition Window** - (_**Ctrl-Alt-L**_): Make the current definition visible (if possible, depending on the editor type).
-  - If called with _**Ctrl-U**_, move point to the beginning of the definition.
+**Emacs+** uses the _Eclipse_ status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations noted below. (As there is no cursor in the minibuffer, editing can be a little tricky.)  The commands discussed below are implemented directly in the minibuffer code, and do not use the normal _Eclipse_ command binding architecture (which means they cannot be changed by the user).  Also, in some cases their behavior is only an analog of the full behavior available in the text editors.  Most commands that use the minibuffer have their own history list (e.g. the _**M-x**_ history is distinct from the _**isearch**_ history), and most history lists will loop around automatically when their end is reached.
 
+- **Previous History** (_**Alt-P**_, _**ESC P**_, _**`<UP-ARROW>`**_): Populate the minibuffer with the previous entry from the history ring.
+- **Next History** (_**Alt-N**_, _**ESC N**_, _**`<DOWN-ARROW>`**_): Populate the minibuffer with the next entry from the history ring.
+- **Execute** (_**`<RET>`**_): Execute the command (if appropriate) and leave.
+- **Exit** (_**Ctrl-]**_, _**Ctrl-G**_, _**ESC ESC**_): Leave the minibuffer without execution. (The _isearch_ command family treats _**Ctrl-G**_ specially depending on the state when it is invoked - see the _isearch_ section in [Common Editing Commands](https://github.com/MulgaSoft/e4macs/wiki/Common-Editing-Commands).)
+- **Edit**: the following commands are available for moving and editing within the minibuffer string (excluding any prompt):
+  - Ctrl-a
+  - Ctrl-b
+  - Ctrl-e
+  - Ctrl-f
+  - Ctrl-k
 </details>
 <details><summary><b>Kill Ring</b></summary>
 
@@ -69,6 +73,15 @@ Enhance the Eclipse **Undo** operation to (partially) mimic the Emacs linkage of
  - **Undo+** (_**Ctrl-/**_, _**Ctrl-\_**_, _**Ctrl-X U**_): Undo some previous change(s)
    - Enabled when the _Emacs-style undo_ preference is set (_default_) otherwise acts just as the unmodified Eclipse undo command
 
+
+</details>
+<details><summary><b>Repositioning the Buffer</b></summary>
+
+- **Recenter Top Bottom** - (_**Ctrl-L**_): Enhance Eclipse recenter to move current line to window center, top, and bottom, successively.
+  - With no prefix argument, the first call redraws the frame and centers point vertically within the window.  Successive calls scroll the window, placing point on the top, bottom,  and middle consecutively.
+  - If called with _**Ctrl-U**_, move current line to window-line specified by the argument.
+- **Reposition Window** - (_**Ctrl-Alt-L**_): Make the current definition visible (if possible, depending on the editor type).
+  - If called with _**Ctrl-U**_, move point to the beginning of the definition.
 
 </details>
 <div align="left">
