@@ -1,6 +1,8 @@
 
 In addition to the regular **Emacs+** plugin, there are is an optional sub-feature that adds a number of bindings that usurp some of the standard **Eclipse** bindings.  These are separated out, as many users may prefer the bindings they would otherwise overwrite.  The optional bindings are present when the _**Emacs+ Options**_ feature is installed.  The MacOS binding features just use the Mac's **Command** key as **Meta** rather than **Options** (**Alt**).
 
+The notation _Rebind override_ shows the command that has had its binding replaced by the preceding command, followed by its new binding. 
+
 <details>
 <summary><b>Getting Information about Commands and their Bindings</b></summary>
 
