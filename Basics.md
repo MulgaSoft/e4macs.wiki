@@ -1,15 +1,14 @@
 **Emacs+** is a child key scheme of the _Eclipse_ provided **Emacs** scheme (which adds bindings for a number of the most basic movement and editing commands).  In general, only commands that are new to or extended in **Emacs+** are documented here.
 
-In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ESC**_ key on most systems (or on a Mac, _**Command**_ key, when the _MacCmd feature_ is loaded); _**C**_ is, of course, _**Ctrl**_.  In editor windows, in most cases if the command binding starts with _**M(eta)**_, _**ESC**_ may be used instead.
+In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ESC**_ key on most systems (or when the _MacCmd feature_ is loaded on a Mac, the _**Command**_ key, ); _**C**_ is, of course, _**Ctrl**_.  In editor windows, in most cases if the command binding starts with _**M(eta)**_, _**ESC**_ may be used instead.
 
 <details><summary><b>The Minibuffer</b></summary>
 
 **Emacs+** uses the _Eclipse_ status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations noted below. (As there is no cursor in the minibuffer, editing can be a little tricky.)  The commands discussed below are implemented directly in the minibuffer code, and do not use the normal _Eclipse_ command binding architecture (which means they cannot be changed by the user).  Also, in some cases their behavior is only an analog of the full behavior available in the text editors.  Most commands that use the minibuffer have their own history list (e.g. the _execute-extended-command_ history is distinct from the _isearch_ history), and most history lists will loop around automatically when their end is reached.
-- **Previous History** (_**M-p**_, _**ESC p**_, _**`<UP-ARROW>`**_): Populate the minibuffer with the previous entry from the history ring.
-- **Next History** (_**M-n**_, _**ESC n**_, _**`<DOWN-ARROW>`**_): Populate the minibuffer with the next entry from the history ring.
+- **Previous History** (_**M-p**_,  _**ESC p**_,  _**`<UP-ARROW>`**_): Populate the minibuffer with the previous entry from the history ring.
+- **Next History** (_**M-n**_,  _**ESC n**_,  _**`<DOWN-ARROW>`**_): Populate the minibuffer with the next entry from the history ring.
 - **Execute** (_**`<RET>`**_): Execute the command (if appropriate) and leave.
-- **Exit** (_**C-]**_, _**C-g**_, _**ESC ESC**_): Leave the minibuffer without execution. (The _isearch_ command family treats _**C-g**_ specially depending on the state \
-when it is invoked - see the _isearch_ section in [Common Editing Commands](https://github.com/MulgaSoft/e4macs/wiki/Common-Editing-Commands).)
+- **Exit** (_**C-g**_,  _**C-]**_,  _**ESC ESC**_): Leave the minibuffer without execution. (The _isearch_ command family treats _**C-g**_ specially depending on the state when it is invoked - see the _isearch_ section in [Common Editing Commands](https://github.com/MulgaSoft/e4macs/wiki/Common-Editing-Commands).)
 - **Edit**: the following commands are available for moving and editing within the minibuffer string (excluding any prompt):
   - _**C-a**_ Move to the beginning 
   - _**C-b**_ Move back one space
