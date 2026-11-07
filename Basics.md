@@ -5,7 +5,6 @@ In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ES
 <details><summary><b>The Minibuffer</b></summary>
 
 **Emacs+** uses the _Eclipse_ status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations noted below. (As there is no cursor in the minibuffer, editing can be a little tricky.)  The commands discussed below are implemented directly in the minibuffer code, and do not use the normal _Eclipse_ command binding architecture (which means they cannot be changed by the user).  Also, in some cases their behavior is only an analog of the full behavior available in the text editors.  Most commands that use the minibuffer have their own history list (e.g. the _execute-extended-command_ history is distinct from the _isearch_ history), and most history lists will loop around automatically when their end is reached.
-
 - **Previous History** (_**M-p**_, _**ESC p**_, _**`<UP-ARROW>`**_): Populate the minibuffer with the previous entry from the history ring.
 - **Next History** (_**M-n**_, _**ESC n**_, _**`<DOWN-ARROW>`**_): Populate the minibuffer with the next entry from the history ring.
 - **Execute** (_**`<RET>`**_): Execute the command (if appropriate) and leave.
@@ -18,8 +17,7 @@ when it is invoked - see the _isearch_ section in [Common Editing Commands](http
   - _**C-e**_ Move to the end
   - _**C-f**_ Move forward one space
   - _**C-k**_ Delete from point to the end
-
-- **Completion**: For minibuffer commands that support completion (e.g. _**C-x b**_ (switch-to-buffer), typing _<`SPACE`>_ or _<`TAB`>_ will pop-up a list of mouse selectable completions.
+- **Completion**: For minibuffer commands that support completion (e.g. _**C-x b**_ (switch-to-buffer)), typing _<`SPACE`>_ or _<`TAB`>_ will pop-up a list of mouse selectable completions.
 - **Searching**: Also, in commands that support completion, _**C-s**_ or _**C-r**_ will search for a substring in the set of completions.
 - **Yanking**: Most minibuffers support yanking from the _kill ring_ into the minbuffer
   - _**C-y**_ Yanks the most recent entry from the _kill ring_ into the minibuffer
@@ -29,9 +27,8 @@ when it is invoked - see the _isearch_ section in [Common Editing Commands](http
 <details><summary><b>Kill Ring</b></summary>
 
 The _kill ring_ expands the ability to retrieve killed text in the _Eclipse_ text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
-
 - **Yank** (_**C-y**_):  Insert the last stretch of killed text
-  - If called with C-u then restore the text from the kill ring, counting back from the most recent as 1
+  - If called with _**C-u**_ then restore the text from the kill ring, counting back from the most recent as 1
 - **Yank-Pop** (_**M-y**_): Replace a just-yanked stretch of killed text with a different stretch
 - **Append Next Kill** (_**C-M-w**_): If the following command is a kill command, append its text to the last killed text instead of starting a new entry on the kill ring
 - **Rotate Yank Pointer** (_**C-M-y**_): Rotate the yank pointer in the kill ring - displays a hint in the status bar
@@ -49,15 +46,14 @@ The _kill ring_ expands the ability to retrieve killed text in the _Eclipse_ tex
       - **U** - undo last operation in the text editor
 </details>
 
-
 <details><summary><b>Mark Rings</b></summary>
 
 When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed onto the buffer-local _mark ring_.  Each buffer remembers up to sixteen previous locations of the _mark_.  Each time a buffer is visited (or re-visited), the first _mark_ that is set is added to the global _mark ring_ (which also has a length of sixteen) as long as the entry at the top of the global _mark ring_ is not from the same buffer. Several commands allow you to set _marks_ and move between _marks_ both locally and globally.
 
-- **Set Mark Command** (_**C-SPACE**_): Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
-- **Push Mark** (_**C-SPACE C-SPACE**_): Sets the _mark_ without activating it, pushing previous _mark_ to the _mark rings_
-- **Pop To Mark** (_**C-u C-SPACE**_): Pop the next _mark_ from the **mark ring** and move to it, saving previous _mark_ to the _mark rings_
-- **Pop Global Mark** (_**C-x C-SPACE**_) : Pop the next global _mark_ from the _mark ring_ and move to it
+- **Set Mark Command** (_**C-`<SPACE>`**_): Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
+- **Push Mark** (_**C-`<SPACE>` C-`<SPACE>`**_): Sets the _mark_ without activating it, pushing previous _mark_ to the _mark ring_
+- **Pop To Mark** (_**C-u C-`<SPACE>`**_): Pop the next _mark_ from the _mark ring_ and move to it, saving previous _mark_ to the _mark ring_
+- **Pop Global Mark** (_**C-x C-`<SPACE>`**_) : Pop the next global _mark_ from the _mark ring_ and move to it
 - **Rotate Global Mark** (_**unbound**_) : Like **Pop Global Mark**, but in the reverse direction
 - **Exchange Point and Mark** (_**C-x C-x**_): Swap _point_ and _mark_ and activate the selection (if necessary)
   - When called on a mouse (or other non-mark) selection, move _point_ and set _mark_, leaving it active
@@ -66,10 +62,10 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
 <details><summary><b>Text Selection</b></summary>
 
 **Emacs+** treats text selection as if _transient-mark-mode_ is always enabled. It modifies the motion keys (including: _**C-f, C-b, M-f, M-b, C-n, C-p, C-a, C-e, M-<, M->,**_ etc.) to extend the current selection when adjacent to an active selection or activated _mark_.
-- **Set Mark Command** (_**C-SPACE**_): Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
+- **Set Mark Command** (_**C-`<SPACE>`**_): Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
 - **Mark Paragraph** (_**M-h**_): Select forward one paragraph
 - **Mark Word** (_**M-@**_): Select forward one word
-- **Mark Sexp** (_**C-M-SPACE**_): Select forward one sexp (balanced expression)
+- **Mark Sexp** (_**C-M-`<SPACE>`**_): Select forward one sexp (balanced expression)
 - **Mark Whole Buffer** (_**C-x h**_): select entire buffer, putting _point_ at the beginning and _mark_ at the end
   - Corrects _Eclipse_ semantics of Select All
 - **Keyboard Quit** (_**C-g**_):  deactivate the current selection (does not change _point_ or _mark_)
