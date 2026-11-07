@@ -22,8 +22,8 @@ when it is invoked - see the _isearch_ section in [Common Editing Commands](http
 - **Completion**: For minibuffer commands that support completion (e.g. _**C-x b**_ (switch-to-buffer), typing _<`SPACE`>_ or _<`TAB`>_ will pop-up a list of mouse selectable completions.
 - **Searching**: Also, in commands that support completion, _**C-s**_ or _**C-r**_ will search for a substring in the set of completions.
 - **Yanking**: Most minibuffers support yanking from the _kill ring_ into the minbuffer
-  - _**C-y**_ Yanks the most recent entry from the kill ring into the minibuffer
-  - _**M-y**_ If preceded by a yank (_**C-y**_ or _**M-y**_) will replace the previous yank with the next entry in the kill ring
+  - _**C-y**_ Yanks the most recent entry from the _kill ring_ into the minibuffer
+  - _**M-y**_ If preceded by a yank (_**C-y**_ or _**M-y**_) will replace the previous yank with the next entry in the _kill ring_
 
 </details>
 <details><summary><b>Kill Ring</b></summary>
