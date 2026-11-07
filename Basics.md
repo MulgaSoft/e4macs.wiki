@@ -2,27 +2,7 @@
 
 In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ESC**_ key on most systems (or when the _MacCmd feature_ is loaded on a Mac, the _**Command**_ key, ); _**C**_ is, of course, _**Ctrl**_.  In editor windows, in most cases if the command binding starts with _**M(eta)**_, _**ESC**_ may be used instead.
 
-<details><summary><b>The Minibuffer</b></summary>
 
-**Emacs+** uses the _Eclipse_ status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations noted below. (As there is no cursor in the minibuffer, editing can be a little tricky.)  The commands discussed below are implemented directly in the minibuffer code, and do not use the normal _Eclipse_ command binding architecture (which means they cannot be changed by the user).  Also, in some cases their behavior is only an analog of the full behavior available in the text editors.  Most commands that use the minibuffer have their own history list (e.g. the _execute-extended-command_ history is distinct from the _isearch_ history), and most history lists will loop around automatically when their end is reached.
-- **Previous History** (_**M-p**_,  _**ESC p**_,  _**`<UP-ARROW>`**_): Populate the minibuffer with the previous entry from the history ring.
-- **Next History** (_**M-n**_,  _**ESC n**_,  _**`<DOWN-ARROW>`**_): Populate the minibuffer with the next entry from the history ring.
-- **Execute** (_**`<RET>`**_): Execute the command (if appropriate) and leave.
-- **Exit** (_**C-g**_,  _**C-]**_,  _**ESC ESC**_): Leave the minibuffer without execution. (The _isearch_ command family treats _**C-g**_ specially depending on the state when it is invoked - see the _isearch_ section in [Common Editing Commands](https://github.com/MulgaSoft/e4macs/wiki/Common-Editing-Commands).)
-- **Edit**: the following commands are available for moving and editing within the minibuffer string (excluding any prompt):
-  - _**C-a**_ Move to the beginning 
-  - _**C-b**_ Move back one space
-  - _**C-d**_ Delete one character after point
-  - _**C-e**_ Move to the end
-  - _**C-f**_ Move forward one space
-  - _**C-k**_ Delete from point to the end
-- **Completion**: For minibuffer commands that support completion (e.g. _**C-x b**_ (switch-to-buffer)), typing _<`SPACE`>_ or _<`TAB`>_ will pop-up a list of mouse selectable completions.
-- **Searching**: Also, in commands that support completion, _**C-s**_ or _**C-r**_ will search for a substring in the set of completions.
-- **Yanking**: Most minibuffers support yanking from the _kill ring_ into the minbuffer
-  - _**C-y**_ Yanks the most recent entry from the _kill ring_ into the minibuffer
-  - _**M-y**_ If preceded by a yank (_**C-y**_ or _**M-y**_) will replace the previous yank with the next entry in the _kill ring_
-
-</details>
 <details><summary><b>Kill Ring</b></summary>
 
 The _kill ring_ expands the ability to retrieve killed text in the _Eclipse_ text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
@@ -58,6 +38,28 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
   - When called on a mouse (or other non-mark) selection, move _point_ and set _mark_, leaving it active
 
 </details>
+<details><summary><b>Minibuffer</b></summary>
+
+**Emacs+** uses the _Eclipse_ status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations noted below. (As there is no cursor in the minibuffer, editing can be a little tricky.)  The commands discussed below are implemented directly in the minibuffer code, and do not use the normal _Eclipse_ command binding architecture (which means they cannot be changed by the user).  Also, in some cases their behavior is only an analog of the full behavior available in the text editors.  Most commands that use the minibuffer have their own history list (e.g. the _execute-extended-command_ history is distinct from the _isearch_ history), and most history lists will loop around automatically when their end is reached.
+- **Previous History** (_**M-p**_,  _**ESC p**_,  _**`<UP-ARROW>`**_): Populate the minibuffer with the previous entry from the history ring.
+- **Next History** (_**M-n**_,  _**ESC n**_,  _**`<DOWN-ARROW>`**_): Populate the minibuffer with the next entry from the history ring.
+- **Execute** (_**`<RET>`**_): Execute the command (if appropriate) and leave.
+- **Exit** (_**C-g**_,  _**C-]**_,  _**ESC ESC**_): Leave the minibuffer without execution. (The _isearch_ command family treats _**C-g**_ specially depending on the state when it is invoked - see the _isearch_ section in [Common Editing Commands](https://github.com/MulgaSoft/e4macs/wiki/Common-Editing-Commands).)
+- **Edit**: the following commands are available for moving and editing within the minibuffer string (excluding any prompt):
+  - _**C-a**_ Move to the beginning 
+  - _**C-b**_ Move back one space
+  - _**C-d**_ Delete one character after point
+  - _**C-e**_ Move to the end
+  - _**C-f**_ Move forward one space
+  - _**C-k**_ Delete from point to the end
+- **Completion**: For minibuffer commands that support completion (e.g. _**C-x b**_ (switch-to-buffer)), typing _<`SPACE`>_ or _<`TAB`>_ will pop-up a list of mouse selectable completions.
+- **Searching**: Also, in commands that support completion, _**C-s**_ or _**C-r**_ will search for a substring in the set of completions.
+- **Yanking**: Most minibuffers support yanking from the _kill ring_ into the minbuffer
+  - _**C-y**_ Yanks the most recent entry from the _kill ring_ into the minibuffer
+  - _**M-y**_ If preceded by a yank (_**C-y**_ or _**M-y**_) will replace the previous yank with the next entry in the _kill ring_
+
+</details>
+
 <details><summary><b>Text Selection</b></summary>
 
 **Emacs+** treats text selection as if _transient-mark-mode_ is always enabled. It modifies the motion keys (including: _**C-f, C-b, M-f, M-b, C-n, C-p, C-a, C-e, M-<, M->,**_ etc.) to extend the current selection when adjacent to an active selection or activated _mark_.
