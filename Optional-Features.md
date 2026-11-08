@@ -15,10 +15,10 @@ The following commands display their results in a Console window (except where n
 * **Describe Variable** (_**C-h v**_): Reads an **Emacs+** variable name from the minibuffer and displays information about it.
 * **Emacs+ News** (_**C-h n**_): Display a history of user visible changes to **Emacs+**.
 * **Where Is Command** (_**C-h w**_): Reads a command name from the minibuffer and displays just the key-binding information about it.
-* **Describe Help Commands** (_**C-h ?**_): Provide help about the Emacs+ help commands.
-
+* **Describe Help Commands** (_**C-h ?**_): Provide help about the Emacs+ help commands.\
+\
 Additionally, since in Eclipse's default binding scheme, _**C-h**_ is used to open the search dialog window, that command is rebound to:
-- **Open Search Dialog** (_**C-h s**_): Opens the default Eclipse search dialog window.
+  - _Rebind override_ - **Open Search Dialog** (_**C-h s**_): Opens the default Eclipse search dialog window.
 
 </details>
 
