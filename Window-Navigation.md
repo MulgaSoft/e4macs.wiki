@@ -16,6 +16,44 @@
 
 
 </details>
+
+<details><summary><b>Split Window Behavior</b></summary>
+
+These commands adapt the **Emacs** notion of window splitting to the _Eclipse_ editor stack.
+[_NB:_ The **other-window** commands can cause some title/window flicker, especially if the editor area is not maximized.]
+
+- **Split Window Horizontally** (_**C-x 2**_): Split the editor stack horizontally and put the current editor below the others
+  - When the _Split current editor ..._ **Emacs+** preference is checked (default), the current editor is split and placed below itself
+- **Split Window Vertically** (_**C-x 3**_): Split the editor stack vertically and put the current editor beside the others
+  - When the _Split current editor ..._ **Emacs+** preference is checked (default), the current editor is split and placed beside itself
+- **Join Other Window** (_**C-x 1**_): Join a previously split editor window to the (upper left) editor stack
+  - When the split editor preference is checked (default), duplicate instances of the editor are closed
+- **Deactivate Window** (_**C-x 0**_):  Remove split editor window from the display
+- **Enlarge Window** (_**C+x }**_): Make selected window larger
+- **Shrink Window** (_**C+x {**_): Make selected window smaller
+- **Balance Windows** (_**C+x +**_): Make windows same height or width in selected frame
+- **Scroll Other Window** (_**C-M-v or M-`PageDown`**_):  Scroll the other window near full screen
+- **Scroll Other Window Down** (_**M-`PageUp`**_):  Scroll the other window down near full screen
+- **Begin Other Window** (_**M-`Home`**_):  Go to the beginning of the buffer in the other window
+- **End Other Window** (_**M-`End`**_):  Go to the end of the buffer in the other window
+- **Recenter Other Window** (_**M-`Insert`**_):  Center point in the other window
+
+</details>
+
+<details><summary><b>Frame Commands Commands</b></summary>
+
+- **Make Frame** (_**C-x 5 2**_): Make a new frame using the current buffer
+  - When the _Split current editor ..._ **Emacs+** preference is checked (default), the current editor is split and moved to a new frame
+  - The **Emacs+** preferences _Initial/Default split frame rectangles_ (when not 0,0,0,0) specify where to place the first/subsequent frames
+  - [_NB:_ _Eclipse_ always forces detached frames to be in front of the workbench window when overlapped]
+- **Join Frame** (_**C+x 5 0**_): Join current frame to the main frame
+- **Join Other Frames** (_**C+x 5 1**_): Join all frames to the main frame
+- **Other Frame** (_**C+x 5 o**_): Activate the next editor frame
+- **Switch to Buffer Other Frame** (_**C+x 5 b**_): Select buffer in another frame
+- **Display Buffer Other Frame** (_**C+x 5 C+o**_): Display Buffer in another Frame
+
+</details>
+
 <br>
 
   [◀️ Advanced Commands](Advanced-and-Extended-Commands) &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus)  &nbsp;&nbsp; [Miscellaneous ▶️](Miscellaneous)
