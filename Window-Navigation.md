@@ -40,7 +40,7 @@ These commands adapt the **Emacs** notion of window splitting to the _Eclipse_ e
 
 </details>
 
-<details><summary><b>Frame Commands Commands</b></summary>
+<details><summary><b>Frame Commands</b></summary>
 
 - **Make Frame** (_**C-x 5 2**_): Make a new frame using the current buffer
   - When the _Split current editor ..._ **Emacs+** preference is checked (default), the current editor is split and moved to a new frame
