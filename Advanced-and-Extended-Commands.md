@@ -25,10 +25,10 @@ These commands deal with _balanced expressions_ , also called _s-expressions_ or
 A keyboard macro is a command defined by the _Eclipse_ user to stand for another sequence of command and key invocations.  Once kbd macros have been saved, they can be set up for subsequent auto-loading on _Eclipse_ restart via the **Emacs+** _Kbd Macros Preferences_ page.
 #### A Note to the Wary:
 The current version of **Emacs+** keyboard macros does not support editing kbd macros. Certain features of _Eclipse_'s specialized editors can impact the creation of keyboard macros.  For example, the Java editor provides options for the auto-closing of parentheses, brackets, strings, etc.  Along with this it adds the convenience of letting the user type the closing syntax, and rather than re-inserting the close it moves forward to the next position.  Unfortunately, _Eclipse_ doesn't expose this in a way Emacs+ can detect, so when defining a keyboard macro, users should avoid typing the closing syntax when it has already been inserted and use _**C-f**_ to end the completing command instead.
-- **Kbd Macro Start** (_**C-x (**_): Start the definition of a Kbd Macro
+- **Kbd Macro Start** (_**C-x `(`**_ ): Start the definition of a Kbd Macro
   - If called with _**C-u**_, append keys to the last keyboard macro after re-executing it.
   - If called with _**C-u C-u**_, append keys to the last keyboard macro without re-executing it.
-- **Kbd Macro End** (_**C-x**_)): End the definition of a Kbd Macro
+- **Kbd Macro End** (_**C-x `)`**_ ): End the definition of a Kbd Macro
 - **Kbd Macro End Or Call** (Optional-binding _**`<F4>`**_): If a Kbd Macro is being defined, end the definition; otherwise, execute the most recent Kbd Macro
 - **Kbd Macro Cal**l (_**C-x e**_, _**C-x C-k k**_): Execute the most recent Kbd Macro
   - If called with _**C-u 0**_ repeat Kbd Macro execution until error/interrupt
@@ -53,9 +53,9 @@ and categories discussion for additional information
 
 Adapt some of the **Emacs** bindings used by _tags-search_ to _Eclipse_.  These commands use a subset of the functionality available in _Eclipse's_ **Search Dialog Window**.  They search for the minibuffer string in the Project, current Working Set, or Workspace.  The minibuffer string is pre-populated with the current selection, or next word (if on the same line) and can be edited by the user.
 - Additionally:
-  - When initiating the search, the current location is stored in a ring buffer.  Use _pop-tag-mark_ (_**M-\***_) to return this location.
+  - When initiating the search, the current location is stored in a ring buffer.  Use _pop-tag-mark_ (_**M-`*`**_) to return this location.
   - regular expressions may be used in the search string
-  - The binding (_**M-,**_) is analogous to _tags-loop-continue_.
+  - The binding (_**M-`,`**_) is analogous to _tags-loop-continue_.
   - _**M-c**_ - Toggles the case sensitivity of the search string
 - **Search in Project** (_**M-s**_): Search for minibuffer text in the Project
 - **Search in Working Set** (_**C-u M-s**_): Search for minibuffer text in the Current Working Set (or Workspace, if no Working Set)
@@ -64,11 +64,11 @@ Adapt some of the **Emacs** bindings used by _tags-search_ to _Eclipse_.  These 
 - **List Matching Lines** (_**unbound**_): alias for Occur
 
 When focus is in the search results window:
-- **Next** (_**M-,**_): Navigate to the next search result
-- **Previous** (_**C-,**_): Navigate to the previous search result
+- **Next** (_**M-`,`**_): Navigate to the next search result
+- **Previous** (_**C-`,`**_): Navigate to the previous search result
 
 When focus is in the text editor window:
-- **Pop Tag Mark** (_**M-\***_): Pop back to where the last search command was invoked
+- **Pop Tag Mark** (_**M-`*`**_): Pop back to where the last search command was invoked
 
 </details>
 
@@ -89,17 +89,15 @@ Rectangle commands operate on rectangular areas of the text, i.e. all the charac
 
 <details><summary><b>Named Registers</b></summary>
 
-Named registers are places in which you can save text or locations for later use. They emulate and extend the venerable _TECO_'s **register** feature. Each register has a name which is a single character.  Once you save text in a register, you can copy it in\
-to the buffer once or many times; a location saved in a register is used by moving point to that position.  Whatever you store in a register remains there until you store something else in that register.  Additional bindings for the most common commands are \
-available in Optional bindings.  When required, these commands propmpt for a register name (_**R**_) in the minibuffer.
+Named registers are places in which you can save text or locations for later use. They emulate and extend the venerable _TECO_'s **register** feature. Each register has a name which is a single character.  Once you save text in a register, you can copy it into the buffer once or many times; a location saved in a register is used by moving point to that position.  Whatever you store in a register remains there until you store something else in that register.  Additional bindings for the most common commands are available in Optional bindings.  These commands prompt for a register name (_**R**_) in the minibuffer.
 
 - **Copy To Register** (_**C-x r s**_):  Copy selection into register _**R**_
   - If called with _**C-u**_, then also delete selection
 - **Copy Rectangle to Register** (_**C-x r r**_): Copy the rectangle into register _**R**_
   - If called with _**C-u**_, then also delete the rectangle
-- **Append to Register** (_**unbound**_):  append selection to text stored in register *r*
+- **Append to Register** (_**unbound**_):  append selection to text stored in register _**R**_
   - If called with _**C-u**_, then also delete selection
-- **Prepend to Register** (_**unbound**_):  prepend selection to text stored in register *r*
+- **Prepend to Register** (_**unbound**_):  prepend selection to text stored in register _**R**_
   - If called with _**C-u**_, then also delete selection
 - **Insert Register** (_**C-x r i, C-x r g**_):  Insert contents of register _**R**_
   - If called with _**C-u**_, then position point at end of inserted text
