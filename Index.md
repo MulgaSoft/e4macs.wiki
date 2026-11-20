@@ -1,2 +1,2 @@
-[undo](./Basics#undo+)
-[yank](./Basics#yank)
+[undo](./Basics#undo+)<br>
+[yank](./Basics#yank)<br>
