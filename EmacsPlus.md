@@ -5,7 +5,7 @@
 * [Basics](Basics)
 * [Command Invocation](Command-Invocation)
 * [Common Editing Commands](Common-Editing-Commands)
-* [Advanced and Extended Commands](Advanced-and-Extended-Commands)
+* [Advanced Editing Commands](Advanced-Editing-Commands)
 * [Window Navigation](Window-Navigation)
 * [Miscellaneous](Miscellaneous)  
 * [Optional Features](Optional-Features)
