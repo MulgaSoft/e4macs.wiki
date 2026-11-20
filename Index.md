@@ -50,6 +50,7 @@
 [rotate-global-mark](./Basics#rotate-global-mark)<br>
 [rotate-yank-pointer](./Basics#rotate-yank-pointer)<br>
 [set-mark-command](./Basics#set-mark-command)<br>
+[set-mark-command (2)](./Basics#set-mark-command2)<br>
 [sort-fields](./Common-Editing-Commands#sort-fields)<br>
 [sort-fold-case](./Common-Editing-Commands#sort-fold-case)<br>
 [sort-lines](./Common-Editing-Commands#sort-lines)<br>
