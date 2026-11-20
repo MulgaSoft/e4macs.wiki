@@ -101,4 +101,4 @@ GNU-style shift select mode: Holding down the _**`<SHIFT>`**_ key while typing a
 
 <br>
 
-  [◀️ Miscellaneous](Miscellaneous) &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus)  &nbsp;&nbsp; [Contents ▶️](EmacsPlus)
+  [◀️ Miscellaneous](Miscellaneous) &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus)  &nbsp;&nbsp; [Index ▶️](Index)
