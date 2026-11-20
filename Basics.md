@@ -6,8 +6,8 @@ In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ES
 <details open><summary><b>Kill Ring</b></summary>
 
 The _kill ring_ expands the ability to retrieve killed text in the _Eclipse_ text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
-<a id="yank"></a>
-- **Yank** (_**C-y**_):  Insert the last stretch of killed text
+
+- **Yank** (_**C-y**_): <a id="yank"></a>Insert the last stretch of killed text
   - If called with _**C-u**_ then restore the text from the kill ring, counting back from the most recent as 1
 - **Yank-Pop** (_**M-y**_): Replace a just-yanked stretch of killed text with a different stretch
 - **Append Next Kill** (_**C-M-w**_): If the following command is a kill command, append its text to the last killed text instead of starting a new entry on the kill ring
