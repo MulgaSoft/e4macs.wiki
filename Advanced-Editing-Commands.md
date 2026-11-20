@@ -43,7 +43,7 @@ The current version of **Emacs+** keyboard macros does not support editing kbd m
   - **IMPORTANT**: Due to internal constraints, the key sequence can not end with a modifier key (i.e. use _**C-x C-k a**_ not _**C-x C-k C-a**_)
 - **Kbd Macro Cycle Ring Next** - (_**C-x C-k C-n**_):<a id="kbd-macro-cycle-ring-next"></a>  Rotate the keyboard macro ring to the next macro (i.e. defined earlier)
 - **Kbd Macro Cycle Ring Previous**  - (_**C-x C-k C-p**_):<a id="kbd-macro-cycle-ring-previous"></a>  Rotate the keyboard macro ring to the previous macro (i.e. defined later)
-- **View Kbd Macro** - (_**C-x C-k C-e**_):<a id="view-kbd-macro"></a> <a id="view-kbd-macro"></a>  View Kbd Macro
+- **View Kbd Macro** - (_**C-x C-k C-e**_):<a id="view-kbd-macro"></a>  View Kbd Macro
   - If called with _**C-u**_, prompt for named Kbd Macro to view
 
 </details>
