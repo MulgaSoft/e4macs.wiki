@@ -1,2 +1,2 @@
 
-[yank](#yank)
+[yank](./Basics#yank)
