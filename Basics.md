@@ -77,6 +77,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
 <details><summary><b>Undo/Redo</b></summary>
 
 Enhance the _Eclipse_ **Undo** operation to (partially) mimic the **Emacs** linkage of undo/redo.  When performing one or more undo commands any non-edit command, other than an undo command, breaks the sequence of undo commands.  Starting from that moment, the entire sequence of undo commands just performed acts as if placed onto the undo stack (i.e. they will be redone in sequence on subsequent undo commands).  Thus, you can redo changes you have undone by typing _**C-f**_ or any other command that has no important effect, and then using the undo command(s).  Note, however, that unlike **Emacs**, as soon as the document is altered other than by an undo/redo command, the redo stack is discarded (as shocking as this discard may sound, this is the normal _Eclipse_ behavior).
+<a id="undo+"></a>
  - **Undo+** (_**C-\_**_, _**C-x u**_): Undo some previous change(s)
    - Also bound to _**C-/**_ when the **Emacs+** _Optional Feature_ is installed
    - Enabled when the _Emacs-style undo_ preference is set (_default_) otherwise acts just as the unmodified _Eclipse_ undo command
