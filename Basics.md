@@ -68,7 +68,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
 
 **Emacs+** treats text selection as if _transient-mark-mode_ is always enabled. It modifies the motion keys (including: _**C-f, C-b, M-f, M-b, C-n, C-p, C-a, C-e, M-<, M->,**_ etc.) to extend the current selection when adjacent to an active selection or activated _mark_.
 - **Set Mark Command** - (_**C-`[SPACE]`**_):<a id="set-mark-command2"></a> Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
-- **Mark Paragraph** - (_**M-h**_):<a id="mark-paragraph"></a> Select forward one paragraph
+- **Mark Paragraph** - (_**M-h**_):<a id="mark-paragraph2"></a> Select forward one paragraph
 - **Mark Word** - (_**M-@**_):<a id="mark-word"></a> Select forward one word
 - **Mark Sexp** - (_**C-M-`[SPACE]`**_):<a id="mark-sexp2"></a> Select forward one sexp (balanced expression)
 - **Mark Whole Buffer** - (_**C-x h**_):<a id="mark-whole-buffer"></a> select entire buffer, putting _point_ at the beginning and _mark_ at the end
