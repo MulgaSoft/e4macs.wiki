@@ -36,9 +36,10 @@ The wildcard characters are __\*__ and **?** and have their usual meaning:
     - _**C-u**_ without digits or minus sign provides 4 as the argument
     - Repeating _**C-u**_ without digits or minus sign multiplies the argument by 4 each time
 
-* Direct **Universal Argument** - (_**M--, M-0, M-1, M-2, M-3, M-4, M-5, M-6, M-7, M-8, M-9, C-M--, C-M-0, C-M-1, C-M-2, C-M-3, C-M-4, C-M-5, C-M-6, C-M-7, C-M-8, C-M-9**_)
-  - Short cut for entering the initial digit of a **Universal Argument** command which is used as part of the numeric argument for the following command
-  - The _**C-\<num\>**_ arguments are available as part of the [_**Emacs+ Options**_](Optional-Features) feature.  They are not automatically included as they may interfere with other bindings already present in the base _Eclipse_.
+* Direct **Universal Argument** - (_**M--, M-0, M-1, M-2, M-3, M-4, M-5, M-6, M-7, M-8, M-9, C-M--, C-M-0, C-M-1, C-M-2, C-M-3, C-M-4, C-M-5, C-M-6, C-M-7, C-M-8, C-M-9**_): <a id="digit-argument"></a>
+  - **Emacs+** does not use a separate _**digit-argument**_ command, and instead uses these keys as a short cut for entering the initial digit of a **Universal Argument** call
+  - These bindings support the subsequent entry of _**C-u**_ as described above
+  - The additional _**C-\<num\>**_ arguments are available as part of the [_**Emacs+ Options**_](Optional-Features) feature.  They are not automatically included as they may interfere with other bindings already present in the base _Eclipse_
 
 </details>
 <details open><summary><b>Repeating Commands</b></summary>
