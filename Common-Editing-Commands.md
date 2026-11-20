@@ -153,6 +153,6 @@ ne.
 <br>
 
  [◀️ Invocation](Command-Invocation) 
- &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus) &nbsp;&nbsp;  [Advanced Commands ▶️](Advanced-and-Extended-Commands)
+ &nbsp;&nbsp; [![Docs](https://github.com/user-attachments/assets/6e0e8f98-df1e-4005-a624-129a03728373)](EmacsPlus) &nbsp;&nbsp;  [Advanced Commands ▶️](Advanced-Editing-Commands)
 
 </div>
