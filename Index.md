@@ -52,7 +52,7 @@
 [jump-to-register](./Advanced-Editing-Commands#jump-to-register)<br>
 [just-one-space](./Common-Editing-Commands#just-one-space)<br>
 [kbd-macro-bind-to-key](./Advanced-Editing-Commands#kbd-macro-bind-to-key)<br>
-[kbd-macro-call---(_](./Advanced-Editing-Commands#kbd-macro-call---(_)<br>
+[kbd-macro-call](./Advanced-Editing-Commands#kbd-macro-call)<br>
 [kbd-macro-cycle-ring-next](./Advanced-Editing-Commands#kbd-macro-cycle-ring-next)<br>
 [kbd-macro-cycle-ring-previous](./Advanced-Editing-Commands#kbd-macro-cycle-ring-previous)<br>
 [kbd-macro-end-or-call](./Advanced-Editing-Commands#kbd-macro-end-or-call)<br>
