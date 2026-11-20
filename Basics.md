@@ -3,7 +3,7 @@
 In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ESC**_ key on most systems (or when the _MacCmd feature_ is loaded on a Mac, the _**Command**_ key, ); _**C**_ is, of course, _**Ctrl**_.  In editor windows, in most cases if the command binding starts with _**M(eta)**_, _**ESC**_ may be used instead.
 
 
-<details><summary><b>Kill Ring</b></summary>
+<details open><summary><b>Kill Ring</b></summary>
 
 The _kill ring_ expands the ability to retrieve killed text in the _Eclipse_ text editors beyond the most recent kill/copy. The _kill ring_ remembers recent line, region and word deletions (adjacent word deletions - forward or back - are collected into a single entry) as well as balanced expression (S-expression) deletions.  By default, word deletions are not copied to the system clipboard; but balanced expression deletions are.  The length of the _kill ring_ defaults to 30 entries.  These and other _kill ring_ behaviors can be modified on the preferences page.
 <a id="yank"></a>
@@ -26,7 +26,7 @@ The _kill ring_ expands the ability to retrieve killed text in the _Eclipse_ tex
       - **U** - undo last operation in the text editor
 </details>
 
-<details><summary><b>Mark Rings</b></summary>
+<details open><summary><b>Mark Rings</b></summary>
 
 When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed onto the buffer-local _mark ring_.  Each buffer remembers up to sixteen previous locations of the _mark_.  Each time a buffer is visited (or re-visited), the first _mark_ that is set is added to the global _mark ring_ (which also has a length of sixteen) as long as the entry at the top of the global _mark ring_ is not from the same buffer. Several commands allow you to set _marks_ and move between _marks_ both locally and globally.
 
@@ -39,7 +39,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
   - When called on a mouse (or other non-mark) selection, move _point_ and set _mark_, leaving it active
 
 </details>
-<details><summary><b>Minibuffer</b></summary>
+<details open><summary><b>Minibuffer</b></summary>
 
 **Emacs+** uses the _Eclipse_ status line for the minibuffer.  As such, it does not support complex editing commands, although the plugin supports a few basic operations noted below. (As there is no cursor in the minibuffer, editing can be a little tricky.)  The commands discussed below are implemented directly in the minibuffer code, and do not use the normal _Eclipse_ command binding architecture (which means they cannot be changed by the user).  Also, in some cases their behavior is only an analog of the full behavior available in the text editors.  Most commands that use the minibuffer have their own history list (e.g. the _execute-extended-command_ history is distinct from the _isearch_ history), and most history lists will loop around automatically when their end is reached.
 - **Previous History** (_**M-p**_,  _**ESC p**_,  _**`[UP-ARROW]`**_): Populate the minibuffer with the previous entry from the history ring.
@@ -61,7 +61,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
 
 </details>
 
-<details><summary><b>Text Selection</b></summary>
+<details open><summary><b>Text Selection</b></summary>
 
 **Emacs+** treats text selection as if _transient-mark-mode_ is always enabled. It modifies the motion keys (including: _**C-f, C-b, M-f, M-b, C-n, C-p, C-a, C-e, M-<, M->,**_ etc.) to extend the current selection when adjacent to an active selection or activated _mark_.
 - **Set Mark Command** (_**C-`[SPACE]`**_): Sets the _mark_ and activates it, pushing previous _mark_ to the _mark rings_
@@ -74,7 +74,7 @@ When the _mark_ is set in a text buffer, the previous _mark_ (if any) is pushed 
   - Corrects _Eclipse_ semantics
 
 </details>
-<details><summary><b>Undo/Redo</b></summary>
+<details open><summary><b>Undo/Redo</b></summary>
 
 Enhance the _Eclipse_ **Undo** operation to (partially) mimic the **Emacs** linkage of undo/redo.  When performing one or more undo commands any non-edit command, other than an undo command, breaks the sequence of undo commands.  Starting from that moment, the entire sequence of undo commands just performed acts as if placed onto the undo stack (i.e. they will be redone in sequence on subsequent undo commands).  Thus, you can redo changes you have undone by typing _**C-f**_ or any other command that has no important effect, and then using the undo command(s).  Note, however, that unlike **Emacs**, as soon as the document is altered other than by an undo/redo command, the redo stack is discarded (as shocking as this discard may sound, this is the normal _Eclipse_ behavior).
 <a id="undo+"></a>
@@ -84,7 +84,7 @@ Enhance the _Eclipse_ **Undo** operation to (partially) mimic the **Emacs** link
 
 
 </details>
-<details><summary><b>Recentering the Buffer</b></summary>
+<details open><summary><b>Recentering the Buffer</b></summary>
 
 - **Recenter Top Bottom** - (_**C-l**_): Enhance _Eclipse_ recenter to move current line to window center, top, and bottom, successively.
   - With no prefix argument, the first call redraws the frame and centers point vertically within the window.  Successive calls scroll the window, placing point on the top, bottom,  and middle consecutively.
