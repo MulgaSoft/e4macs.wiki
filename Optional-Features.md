@@ -39,7 +39,7 @@ GNU-style shift select mode: Holding down the **`[SHIFT]`** key while typing a c
 command avoids setting the mark anew; therefore, a series of shifted cursor motion commands will continuously extend the region. In addition to the usual ways of deactivating the mark, the mark is deactivated by any unshifted cursor motion command.
 - **Forward Character** (_**C-`[SHIFT]`-f**_):<a id="forward-character"></a>
 - **Backward Character** (_**C-`[SHIFT]`-b**_):<a id="backward-character"></a>
-  - Rebind override - **Toggle Breakpoint** (_**C-x `[SPACE]`**_)<a id="toggle-breakpoint2"></a> . See GUD bindings below
+  - Rebind override - **Toggle Breakpoint** (_**C-x `[SPACE]`**_)<a id="toggle-breakpoint2"></a> . See GUD bindings above
 - **Forward Word** (_**M-`[SHIFT]`-f**_):<a id="forward-word"></a>
 - **Backward Word** (_**M-`[SHIFT]`-b**_):<a id="backward-word"></a>
 - **Forward Sexp** (_**C-M-`[SHIFT]`-f**_):<a id="forward-sexp2"></a>
