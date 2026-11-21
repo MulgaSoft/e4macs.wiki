@@ -76,6 +76,7 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
   - Rebind override - **Show Outline:** (_**C-`]`**_) <a id="show-outline:"></a>
 - **New Line Indent** (_**C-j**_):<a id="new-line-indent"></a>  Insert newline, move cursor and potentially indent
   - Any potential indentation is handled directly by the current editor
+  - This is actually just a side-effect of removing the default _Eclipse_ binding, so that it behaves the same as `[RET]`
 - **Transpose Characters** (_**C-t**_):<a id="transpose-characters2"></a>
   - Rebind override - **Show Hierarchy:** (_**C-`[`**_)<a id="show-hierarchy:"></a>
 ### Numeric Arguments: ###
