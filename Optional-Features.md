@@ -30,7 +30,7 @@ Bindings for _Eclipse_ version of the GUD Commands:
 - **Resume** (_**C-c C-r, C-x C-a C-r**_):<a id="resume"></a>  Continue execution without specifying any stopping point.
 - **Run To-line** (_**C-c C-u, C-x C-a C-u**_):<a id="run-to-line"></a>  Continue execution to the line point is on
 - **Step Return** (_**C-c C-f, C-x C-a C-f**_):<a id="step-return"></a>  Run the program until the current stack frame returns or stops for some other reason.
-- **Inspect** (_**C-c C-p, C-x C-a C-p**_):<a id="inspect"></a>  Inspect the result of evaluating the (selected) text at point
+<!-- - **Inspect** (_**C-c C-p, C-x C-a C-p**_):<a id="inspect"></a>  Inspect the result of evaluating the (selected) text at point -->
 </details>
 
 <details open><summary><b>Shift Selection</b></summary>
