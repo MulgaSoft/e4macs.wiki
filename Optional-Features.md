@@ -42,12 +42,12 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
   - Rebind override - **Toggle Breakpoint** (_**C-x `[SPACE]`**_)<a id="toggle-breakpoint2"></a> . See GUD bindings below
 - **Forward Word** (_**M-`[SHIFT]`-f**_):<a id="forward-word"></a>
 - **Backward Word** (_**M-`[SHIFT]`-b**_):<a id="backward-word"></a>
-- **Forward Sexp** (_**C-M-`[SHIFT]`-f**_):<a id="forward-sexp"></a>
-- **Backward Sexp** (_**C-M-`[SHIFT]`-b**_):<a id="backward-sexp"></a>
+- **Forward Sexp** (_**C-M-`[SHIFT]`-f**_):<a id="forward-sexp2"></a>
+- **Backward Sexp** (_**C-M-`[SHIFT]`-b**_):<a id="backward-sexp2"></a>
 - **Next Line** (_**C-`[SHIFT]`-n**_):<a id="next-line"></a>
 - **Previous Line** (_**C-`[SHIFT]`-p**_):<a id="previous-line"></a>
-- **Forward Paragraph** (_**C-`[SHIFT]`-DOWN**_):<a id="forward-paragraph"></a>
-- **Backward Paragraph** (_**C-`[SHIFT]`-UP**_):<a id="backward-paragraph"></a>
+- **Forward Paragraph** (_**C-`[SHIFT]`-DOWN**_):<a id="forward-paragraph2"></a>
+- **Backward Paragraph** (_**C-`[SHIFT]`-UP**_):<a id="backward-paragraph2"></a>
 - **Begin Line** (_**C-`[SHIFT]`-a**_):<a id="begin-line"></a>
 - **End Line** (_**C-`[SHIFT]`-e**_):<a id="end-line"></a>
 - **Scroll Up** (_**C-`[SHIFT]`-v**_):<a id="scroll-up"></a>
@@ -67,16 +67,16 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
   - Rebind override - **Forward History**: (_**C-x-`<RIGHT>`**_)<a id="forward-history"></a>
 - **Backward Balanced Expression** (_**M-`[LEFT]`**_):<a id="backward-balanced-expression"></a>
   - Rebind override - **Backward History**: (_**C-x-`<LEFT>`**_)<a id="backward-history"></a>
-- **Down List** (_**C-M-`[DOWN]`**_):<a id="down-list"></a>
-- **Backward Up List** (_**C-M-`[UP]`**_):<a id="backward-up-list"></a>
+- **Down List** (_**C-M-`[DOWN]`**_):<a id="down-list2"></a>
+- **Backward Up List** (_**C-M-`[UP]`**_):<a id="backward-up-list2"></a>
 ### Paragraph, Line and Character Commands: ###
-- **Forward paragraph** (_**C-`[DOWN]`**_):<a id="forward-paragraph"></a>  Move forward to end of paragraph
-- **Backward paragraph** (_**C-`[UP]`**_):<a id="backward-paragraph"></a>  Move backward to start of paragraph
+- **Forward paragraph** (_**C-`[DOWN]`**_):<a id="forward-paragraph3"></a>  Move forward to end of paragraph
+- **Backward paragraph** (_**C-`[UP]`**_):<a id="backward-paragraph3"></a>  Move backward to start of paragraph
 - **Open line** (_**C-o**_):<a id="open-line"></a>  Insert newline and leave cursor before it
   - Rebind override - **Show Outline:** (_**C-`]`**_) <a id="show-outline:"></a>
 - **New Line Indent** (_**C-j**_):<a id="new-line-indent"></a>  Insert newline, move cursor and potentially indent
   - Any potential indentation is handled directly by the current editor
-- **Transpose Characters** (_**C-t**_):<a id="transpose-characters"></a>
+- **Transpose Characters** (_**C-t**_):<a id="transpose-characters2"></a>
   - Rebind override - **Show Hierarchy:** (_**C-`[`**_)<a id="show-hierarchy:"></a>
 ### Numeric Arguments: ###
 - Digit **Universal Argument** <a id="digit-argument2"></a>(_**C-0, C-1, C-2, C-3, C-4, C-5, C-6, C-7, C-8, C-9**_): controlled by an **Emacs+** preference (For Mac OS X users, this applies to _**Command-<some number>**_)
