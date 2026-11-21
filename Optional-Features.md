@@ -46,8 +46,8 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
 - **Backward Sexp** (_**C-M-`[SHIFT]`-b**_):<a id="backward-sexp2"></a>
 - **Next Line** (_**C-`[SHIFT]`-n**_):<a id="next-line"></a>
 - **Previous Line** (_**C-`[SHIFT]`-p**_):<a id="previous-line"></a>
-- **Forward Paragraph** (_**C-`[SHIFT]`-DOWN**_):<a id="forward-paragraph2"></a>
-- **Backward Paragraph** (_**C-`[SHIFT]`-UP**_):<a id="backward-paragraph2"></a>
+- **Forward Paragraph** (_**C-`[SHIFT]`-`[DOWN]`**_):<a id="forward-paragraph2"></a>
+- **Backward Paragraph** (_**C-`[SHIFT]`-`[UP]`**_):<a id="backward-paragraph2"></a>
 - **Begin Line** (_**C-`[SHIFT]`-a**_):<a id="begin-line"></a>
 - **End Line** (_**C-`[SHIFT]`-e**_):<a id="end-line"></a>
 - **Scroll Up** (_**C-`[SHIFT]`-v**_):<a id="scroll-up"></a>
@@ -64,9 +64,9 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
 - **Kbd Macro End Or Call** (_**`[F4]`**_):<a id="kbd-macro-end-or-call2"></a>  end definition or execute the most recent Kbd Macro
 ### Sexp Commands: ###
 - **Forward Balanced Expression** (_**M-`[RIGHT]`**_):<a id="forward-balanced-expression"></a>
-  - Rebind override - **Forward History**: (_**C-x-`<RIGHT>`**_)<a id="forward-history"></a>
+  - Rebind override - **Forward History**: (_**C-x-`[RIGHT]`**_)<a id="forward-history"></a>
 - **Backward Balanced Expression** (_**M-`[LEFT]`**_):<a id="backward-balanced-expression"></a>
-  - Rebind override - **Backward History**: (_**C-x-`<LEFT>`**_)<a id="backward-history"></a>
+  - Rebind override - **Backward History**: (_**C-x-`[LEFT]`**_)<a id="backward-history"></a>
 - **Down List** (_**C-M-`[DOWN]`**_):<a id="down-list2"></a>
 - **Backward Up List** (_**C-M-`[UP]`**_):<a id="backward-up-list2"></a>
 ### Paragraph, Line and Character Commands: ###
