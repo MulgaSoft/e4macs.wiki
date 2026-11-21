@@ -122,7 +122,6 @@
 ***
 [name-last-kbd-macro](./Advanced-Editing-Commands#name-last-kbd-macro)<br>
 [narrow-to-region](./Advanced-Editing-Commands#narrow-to-region)<br>
-[new-line-indent](./Optional-Features#new-line-indent)<br>
 [next-line](./Optional-Features#next-line)<br>
 [next-view](./Optional-Features#next-view)<br>
 [next](./Advanced-Editing-Commands#next)<br>
