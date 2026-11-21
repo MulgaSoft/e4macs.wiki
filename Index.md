@@ -1,4 +1,3 @@
-***
 [align-regexp](./Common-Editing-Commands#align-regexp)<br>
 [append-next-kill](./Basics#append-next-kill)<br>
 [append-to-register](./Advanced-Editing-Commands#append-to-register)<br>
