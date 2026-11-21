@@ -9,6 +9,7 @@
 * [Window Navigation](Window-Navigation)
 * [Miscellaneous](Miscellaneous)  
 * [Optional Features](Optional-Features)
+* [Index](Index)
 
 # Building Emacs+
 
