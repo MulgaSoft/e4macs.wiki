@@ -83,7 +83,7 @@
 [indent-rigidly](./Common-Editing-Commands#indent-rigidly)<br>
 [insert-register](./Advanced-Editing-Commands#insert-register)<br>
 [insert-register(2)](./Optional-Features#insert-register2)<br>
-[inspect](./Optional-Features#inspect)<br>
+<!-- [inspect](./Optional-Features#inspect)<br> -->
 ***
 [join-frame](./Window-Navigation#join-frame)<br>
 [join-other-frames](./Window-Navigation#join-other-frames)<br>
