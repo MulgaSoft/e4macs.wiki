@@ -80,7 +80,10 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
   - Rebind override - **Show Hierarchy:** (_**C-`[`**_)<a id="show-hierarchy:"></a>
 ### Numeric Arguments: ###
 - Digit **Universal Argument** <a id="digit-argument2"></a>(_**C-0, C-1, C-2, C-3, C-4, C-5, C-6, C-7, C-8, C-9**_): controlled by an **Emacs+** preference (For Mac OS X users, this applies to _**Command-<some number>**_)
-  - To enable the use of _**C-\<number\>**_ as digit-argument the **Emacs+** _Force digit-argument interpretation_ preference should be set. A number of editors plugins use _**C-\<some number\>**_ as either a command or a prefix argument (for example, the java editor uses _**C-2**_ as a prefix key for assorted _Quick Assist_ functionality). When the preference is on, then all the _**C-\<number\>**_ keys will always provide the digit-argument functionality. If the preference is off, then no overlapping _**C-\<number\>**_ keys will provide the digit-argument functionality. To make sure that Eclipse's internal key bindings are built consistently, a restart of the workbench is strongly suggested whenever the preference is changed.
+  - To enable the use of _**C-\<number\>**_ as digit-argument the **Emacs+** _Force digit-argument interpretation_ preference should be set. This is not enabled by default as a number of editor plugins use _**C-\<number\>**_ as either a command or a prefix argument (for example, the java editor uses _**C-2**_ as a prefix key for assorted _Quick Assist_ functionality). 
+    - When the preference is on, then all the _**C-\<number\>**_ keys will always provide the digit-argument functionality. 
+    - If the preference is off, then no overlapping _**C-\<number\>**_ keys will provide the digit-argument functionality. 
+    - To make sure that _Eclipse's_ internal key bindings are built consistently, a restart of the workbench is strongly suggested whenever the preference is changed.
 
 ### Language Specific Functionality: ###
 - **Open Declaration** (_**M-.**_):<a id="open-declaration"></a>  Open an editor on the selected element.  The mark is set on the current location before the command is executed.
