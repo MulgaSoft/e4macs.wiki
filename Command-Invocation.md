@@ -24,8 +24,8 @@ The wildcard characters are __\*__ and **?** and have their usual meaning:
 **Command Categories** - In _Eclipse_, commands are associated with categories.<a name="category-anchor"></a>  In the context of text editing some categories are more useful than others. Therefore _**M-x**_ uses an initial set of _Eclipse_ categories to constrain the entries in the completion pop-up. The set of categories is configurable on the **Emacs+** preference page.  If you have loaded additional plugins that you want access to via _**M-x**_, be sure to include their category in your category set.
   - In cases where multiple categories provide commands with the same name, the unique identifier, along with any provided documentation, can be determined using the hover text or via the command help.
   - To enable _**M-x**_'s execution of a named keyboard macro, the _Emacs+ Keyboard Macros_ category must be present in the _Preferences_ categories list.  If it is not, select _`New`_ and add it from the category list pop-up.
-### Command Arguments
 
+### Command Arguments
 - **Universal-Argument** - (_**C-u**_):<a id="universal-argument"></a> Reads a numeric argument for the following command.  The universal argument is applicable to text and most movement and text editing commands.  Note that _**C-u**_ may also be followed by an _**M-x \<command\>**_.
 
     - Digits or minus sign following _**C-u**_ make up the numeric argument
@@ -38,8 +38,8 @@ The wildcard characters are __\*__ and **?** and have their usual meaning:
   - **Emacs+** does not use a separate _**digit-argument**_ command, and instead uses these keys as a short cut for entering the initial digit of a **Universal Argument** call
   - These bindings support the subsequent entry of _**C-u**_ as described above
   - The additional _**C-\<num\>**_ arguments are available as part of the [_**Emacs+ Options**_](./Optional-Features#digit-argument2) feature.  They are not automatically included as they may interfere with other bindings already present in the base _Eclipse_
-### Repeating Commands
 
+### Repeating Commands
 - **Repeat** - (_**C-x z**_): <a id="repeat"></a> Repeats the most recently executed text editing command.  A repeated command uses the same arguments that were used before (e.g. _**C-u 20 C-d**_ deletes 20 characters; calling _**C-x z**_ immediately after, will delete 20 more).
 
     - If called with _**C-u \<num\>**_, the new argument is applied to the repeated command.
