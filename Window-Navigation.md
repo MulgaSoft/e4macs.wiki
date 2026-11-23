@@ -1,4 +1,4 @@
-<details open><summary><b>Buffer Switching Commands</b></summary>
+### Buffer Switching
 
 - **Switch To Buffer** - (_**C-x b**_):<a id="switch-to-buffer"></a>  Activate current text editor and prompt for a buffer to switch to.  Replaces the _Eclipse_ version with a minibuffer based implementation that provides:
   - Defaulting to the previous editor buffer
@@ -14,11 +14,7 @@
 - **Display Buffer Other Window** - (_**C-x 4 c-o**_):<a id="display-buffer-other-window"></a>  Display the buffer shown in the minibuffer in another window without selecting it
 - **Open Declaration Other Window** - (_**C-x 4 .**_):<a id="open-declaration-other-window"></a>  Open declaration of the element under point in another window stack
 
-
-</details>
-
-<details open><summary><b>Split Window Behavior</b></summary>
-
+### Split Window Behavior
 These commands adapt the **Emacs** notion of window splitting to the _Eclipse_ editor stack.
 [_NB:_ The **other-window** commands can cause some title/window flicker, especially if the editor area is not maximized.]
 
@@ -38,10 +34,7 @@ These commands adapt the **Emacs** notion of window splitting to the _Eclipse_ e
 - **End Other Window** - (_**M-`[End]`**_):<a id="end-other-window"></a>   Go to the end of the buffer in the other window
 - **Recenter Other Window** - (_**M-`[Insert]`**_):<a id="recenter-other-window"></a>   Center point in the other window
 
-</details>
-
-<details open><summary><b>Frame Commands</b></summary>
-
+### Frame Commands
 - **Make Frame** - (_**C-x 5 2**_):<a id="make-frame"></a>  Make a new frame using the current buffer
   - When the _Split current editor ..._ **Emacs+** preference is checked (default), the current editor is split and moved to a new frame
   - The **Emacs+** preferences _Initial/Default split frame rectangles_ (when not 0,0,0,0) specify where to place the first/subsequent frames
@@ -51,9 +44,6 @@ These commands adapt the **Emacs** notion of window splitting to the _Eclipse_ e
 - **Other Frame** - (_**C+x 5 o**_):<a id="other-frame"></a>  Activate the next editor frame
 - **Switch to Buffer Other Frame** - (_**C+x 5 b**_):<a id="switch-to-buffer-other-frame"></a>  Select buffer in another frame
 - **Display Buffer Other Frame** - (_**C+x 5 C+o**_):<a id="display-buffer-other-frame"></a>  Display Buffer in another Frame
-
-</details>
-
 
 <br>
 
