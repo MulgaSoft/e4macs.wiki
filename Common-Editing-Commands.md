@@ -1,5 +1,4 @@
-<details open><summary><b>Line and Character Commands</b></summary>
-
+### Line and Character Commands
 - **Forward block of lines** - (_**unbound**_):<a id="forward-block-of-lines"></a>  Move down _n_ lines (default 6) [_from XEmacs_]
 - **Backward block of lines** - (_**unbound**_):<a id="backward-block-of-lines"></a>  Move up _n_ lines (default 6) [_from XEmacs_]
   - The value of _n_ may be set on the **Emacs+** preference page
@@ -16,20 +15,15 @@
   - _NB:_ Typically the _Eclipse_ preference _Current line highlight_ will need to be changed for this to be visible [in _General\> Editors\> Text Editors_]
 - **Global Whitespace Mode** - (_**unbound**_):<a id="global-whitespace-mode"></a>  Toggle display of whitespace in the buffer
 
-</details>
-
-<details open><summary><b>Position Information</b></summary>
-
+### Position Information
 The following commands display their results in the status area at the bottom of the _Eclipse_ window.
 - **Count Lines Buffer** - (_**C-x l**_):<a id="count-lines-buffer"></a>   Show the number of lines in current buffer, and how many are before or after point
 - **Count Lines Region** - (_**M-=**_):<a id="count-lines-region"></a>   Show the number of lines and characters in the region
 - **Count Matches** - (_**unbound**_):<a id="count-matches"></a>   Show the number of matches following point for the entered REGEXP
 - **What Cursor Position** - (_**C-x =**_):<a id="what-cursor-position"></a>   Show information on cursor position
 - **What Line** - (_**unbound**_):<a id="what-line"></a>   Show the current buffer line number and if narrowed, the current line number of the narrowed region
-</details>
 
-<details open><summary><b>Line Sorting</b></summary>
-
+### Line Sorting
 The _Sort_ commands can be called with an argument to affect their behavior.
 - **Sort Lines** - (_**unbound**_):<a id="sort-lines"></a>  Sort lines in region alphabetically
   - Ignores initial spacing on each line
@@ -43,10 +37,7 @@ The _Sort_ commands can be called with an argument to affect their behavior.
   - If called with an argument, show current value without changing it
 - **Reverse Region** - (_**unbound**_):<a id="reverse-region"></a>  Reverse the order of lines in a region
 
-</details>
-
-<details open><summary><b>Search and Replace</b></summary>
-
+### Search and Replace
 Enhances the incremental search commands and adds additional search and replace commands. Each search command has a history list (implemented as a ring buffer) traversed by **M-n** and **M-p** (or **DOWN_ARROW** and **UP_ARROW**).  Wrapped searches are denoted by an asterisk in the command prompt.
 - In general, the search and replace commands support the following:
   - **M-c** - Toggle the case sensitivity of the i-search
@@ -82,9 +73,7 @@ ch string
 
 Replace commands preserve case in each match if the search-string has no uppercase letters. (Preserving case means that if the string matched is all caps, or capitalized, then its replacement is uppercased or capitalized.)
 
-</details>
-
-<details open><summary><b>Transpositions</b></summary>
+### Transpositions
 
 All the transposition commands support negative _**C-u**_ to transpose in the opposite direction. And all (except for _**C-t**_) support _**C-u 0**_ to transpose their elements between point and mark.
 - **Transpose Characters** - (_**C-t**_):<a id="transpose-characters"></a>    Interchange characters around point
@@ -95,19 +84,13 @@ All the transposition commands support negative _**C-u**_ to transpose in the op
 - **Transpose Sexps** - (_**C-M-t**_):<a id="transpose-sexps"></a>  Interchange balanced expressions around point, leaving point at end of them.
 - **Transpose Paragraphs** - (_**unbound**_): Interchange paragraphs around point, leaving point at the end of them.
 
-</details>
-
-<details open><summary><b>Case Conversion</b></summary>
-
+### Case Conversion
 All the case conversion commands support _**M--**_ (i.e. _**M-`<minus>`**_) to case convert the immediately preceding word without moving the cursor.
 - **Capitalize** - (_**M-c**_):<a id="capitalize"></a>  Capitalize the selected region or the following word
 - **Lowercase** - (_**M-l**_):<a id="lowercase"></a>  Lower case the selected region or the following word
 - **Uppercase** - (_**M-u**_):<a id="uppercase"></a>  Upper case the selected region or the following word
 
-</details>
-
-<details open><summary><b>Paragraph Commands</b></summary>
-
+### Paragraph Commands
 - **Forward Paragraph** - (_**M-}**_):<a id="forward-paragraph"></a>  Move forward to end of paragraph
 - **Backward Paragraph** - (_**M-{**_):<a id="backward-paragraph"></a>  Move backward to start of paragraph
 - **Mark Paragraph** - (_**M-h**_):<a id="mark-paragraph"></a>  Select forward one paragraph
@@ -116,9 +99,7 @@ All the case conversion commands support _**M--**_ (i.e. _**M-`<minus>`**_) to c
   - If called with negative _**C-u**_, moves it backwards.
   - If called with _**C-u 0**_, exchanges the current paragraph with the one containing the mark.
 
-</details>
-
-<details open><summary><b>Space Handling</b></summary>
+### Space Handling
 
 - **Back To Indent** - (_**M-m**_):<a id="back-to-indent"></a>  Move point to first non-whitespace character on the line
 - **Delete Blank Lines** - (_**C-x C-o**_):<a id="delete-blank-lines"></a>
@@ -131,9 +112,7 @@ All the case conversion commands support _**M--**_ (i.e. _**M-`<minus>`**_) to c
 - **Delete Indentation** - (_**M-^**_):<a id="delete-indentation"></a>  Join this line to previous line and fix up the whitespace at the join
   - If called with _**C-u**_, then join to the following line
 
-</details>
-
-<details open><summary><b>Indenting and Alignment</b></summary>
+### Indenting and Alignment
 
 _Eclipse_ does not provide a way to reliably determine whether a given editor class has been configured to use tabs or spaces.  Therefore, **Emacs+** uses the setting of the default tabs preference setting (_Preferences> General> Editors> Text Editors> Insert spaces for tabs_) to determine the most likely appropriate behavior (_NB:_ different editors use different preferences - or even internal heuristics - when inserting tabs/spaces).
 
