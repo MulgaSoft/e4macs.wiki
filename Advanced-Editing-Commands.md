@@ -1,11 +1,8 @@
-<details open><summary><b>Narrow Region</b></summary>
-
+### Narrow Region
 - **Narrow to Region** - (_**C-x n n**_):<a id="narrow-to-region"></a>  Restrict editing of the buffer to the selected region
 - **Widen** - (_**C-x n w**_):<a id="widen"></a>  Remove the narrowing restriction from the buffer
-</details>
 
-<details open><summary><b>Balanced Expression Behavior</b></summary>
-
+### Balanced Expressions
 These commands deal with _balanced expressions_ , also called _s-expressions_ or _sexps_.  Balanced expressions typically include symbols, numbers, and string constants, as well as any pair of matching delimiters and their contents.  If the _Force strict balanced-expression interpretation_ preference is set (default) then the commands will not move out of the containing expression.
 - **Forward Sexp** - (_**C-M-f**_):<a id="forward-sexp"></a>  Move forward one sexp
 - **Backward Sexp** - (_**C-M-b**_):<a id="backward-sexp"></a>  Move back one sexp
@@ -18,10 +15,7 @@ These commands deal with _balanced expressions_ , also called _s-expressions_ or
 - **Backward Up List** - (_**C-M-u**_):<a id="backward-up-list"></a>  Move backward out of one level of bracketed expressions
   - With a negative argument, the command moves forward and up one or more levels
 
-</details>
-
-<details open><summary><b>Keyboard Macros</b></summary>
-
+### Keyboard Macros
 A keyboard macro is a command defined by the _Eclipse_ user to stand for another sequence of command and key invocations.  Once kbd macros have been saved, they can be set up for subsequent auto-loading on _Eclipse_ restart via the **Emacs+** _Kbd Macros Preferences_ page.
 #### A Note to the Wary:
 The current version of **Emacs+** keyboard macros does not support editing kbd macros. Certain features of _Eclipse_'s specialized editors can impact the creation of keyboard macros.  For example, the Java editor provides options for the auto-closing of parentheses, brackets, strings, etc.  Along with this it adds the convenience of letting the user type the closing syntax, and rather than re-inserting the close it moves forward to the next position.  Unfortunately, _Eclipse_ doesn't expose this in a way Emacs+ can detect, so when defining a keyboard macro, users should avoid typing the closing syntax when it has already been inserted and use _**C-f**_ to end the completing command instead.
@@ -46,10 +40,7 @@ The current version of **Emacs+** keyboard macros does not support editing kbd m
 - **View Kbd Macro** - (_**C-x C-k C-e**_):<a id="view-kbd-macro"></a>  View Kbd Macro
   - If called with _**C-u**_, prompt for named Kbd Macro to view
 
-</details>
-
-<details open><summary><b>Tags-like Search</b></summary>
-
+### Tags-like Search
 Adapt some of the **Emacs** bindings used by _tags-search_ to _Eclipse_.  These commands use a subset of the functionality available in _Eclipse's_ **Search Dialog Window**.  They search for the minibuffer string in the Project, current Working Set, or Workspace.  The minibuffer string is pre-populated with the current selection, or next word (if on the same line) and can be edited by the user.
 - Additionally:
   - When initiating the search, the current location is stored in a ring buffer.  Use _pop-tag-mark_ (_**M-`*`**_) to return this location.
@@ -69,10 +60,7 @@ When focus is in the search results window:
 When focus is in the text editor window:
 - **Pop Tag Mark** - (_**M-`*`**_):<a id="pop-tag-mark"></a>  Pop back to where the last search command was invoked
 
-</details>
-
-<details open><summary><b>Rectangle Commands</b></summary>
-
+### Rectangles
 Rectangle commands operate on rectangular areas of the text, i.e. all the characters between a certain pair of columns, in a certain range of lines.  A selection is typically used to denote the rectangle, but if nothing is selected, the area between point and mark is used.  _NB:_ Starting with the Galileo release of _Eclipse_, there is a block selection mode that provides useful rectangle features as well.
 
 - **Kill Rectangle** - (_**C-x r k**_):<a id="kill-rectangle"></a>   Kill the text of the rectangle, saving its contents as the last killed rectangle
@@ -84,10 +72,8 @@ Rectangle commands operate on rectangular areas of the text, i.e. all the charac
 - **Replace Rectangle** - (_**C-x r t**_):<a id="replace-rectangle"></a>   Prompts for a  _**\<STRING\>**_ and replaces rectangle contents with _**\<STRING\>**_ on each line
 - **String Rectangle** - (_**unbound**_):<a id="string-rectangle"></a>   Prompts for a  _**\<STRING\>**_ and replaces rectangle contents with _**\<STRING\>**_ on each line
 - **String Insert Rectangle** - (_**unbound**_):<a id="string-insert-rectangle"></a>   Prompts for a  _**\<STRING\>**_ and inserts it on each line of the rectangle
-</details>
 
-<details open><summary><b>Named Registers</b></summary>
-
+### Named Registers
 Named registers are places in which you can save text or locations for later use. They emulate and extend the venerable _TECO_'s register feature. Each register has a name which is a single character.  Once you save text in a register, you can copy it into the buffer once or many times; a location saved in a register is used by moving point to that position.  Whatever you store in a register remains there until you store something else in that register.  Additional bindings for the most common commands are available in Optional bindings.  These commands prompt for a register name (_**R**_) in the minibuffer.
 
 - **Copy To Register** - (_**C-x r s**_):<a id="copy-to-register"></a>   Copy selection into register _**R**_
@@ -110,9 +96,6 @@ Named registers are places in which you can save text or locations for later use
   - If called with _**C-u**_, use universal argument as increment, else increment by 1
 - **View Register** - (_**C-x r v**_):<a id="view-register"></a>   Display what is contained in register _**R**_
 - **List Registers** - (_**C-u C-x r v**_):<a id="list-registers"></a>  Display information about all named registers in use
-
-</details>
-
 
 <br>
 
