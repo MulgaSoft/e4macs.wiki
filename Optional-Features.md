@@ -1,10 +1,9 @@
-
+<a id="discussion"></a>
 In addition to the regular **Emacs+** plugin, there is an optional sub-feature that adds a number of bindings that usurp some of the standard _Eclipse_ bindings.  These are separated out, as many users may prefer the bindings they would otherwise overwrite.  The optional bindings are present when the _**Emacs+ Options**_ feature is installed.  The MacOS binding features just use the Mac's **Command** key as **Meta** rather than **Options** (**Alt**).
 
 The notation _Rebind override_ shows the command that has had its binding replaced by the preceding command, followed by its new binding. 
 
-<details open><summary><b>Getting Information about Commands and their Bindings</b></summary>
-
+###Getting Information about Commands and their Bindings
 The following commands display their results in a Console window (except where noted).
 - **Apropos Command** (_**C-h a**_):<a id="apropos-command"></a>  Reads a string from the minibuffer and displays list of matching commands.
 - **Describe Bindings** (_**C-h b**_):<a id="describe-bindings"></a>  Shows a list of all currently active key bindings and the associated commands.
@@ -19,11 +18,8 @@ The following commands display their results in a Console window (except where n
 Additionally, since in Eclipse's default binding scheme, _**C-h**_ is used to open the search dialog window, that command is rebound to:
   - _Rebind override_ - **Open Search Dialog** (_**C-h s**_): <a id="open-search-dialog"></a> Opens the default Eclipse search dialog window.
 
-</details>
-
-<details open><summary><b>GNU-style GUD (Grand Unified Debugger) bindings</b></summary>
-
-Bindings for _Eclipse_ version of the GUD Commands:
+### GNU-style GUD bindings
+Bindings for _Eclipse_ version of the **GUD** (Grand Unified Debugger) Commands:
 - **Toggle Breakpoint** (_**C-x `[SPACE]`, C-x C-a `[SPACE]`**_):<a id="toggle-breakpoint"></a>  Toggle a breakpoint on the source line that point is on.
 - **Step Into** (_**C-c C-s, C-x C-a C-s**_):<a id="step-into"></a>  Execute a single line of code.  If the line contains a function call, execution stops after entering the called function.
 - **Step Over** (_**C-c C-n, C-x C-a C-n**_):<a id="step-over"></a>  Execute a single line of code, stepping across entire function calls
@@ -31,10 +27,8 @@ Bindings for _Eclipse_ version of the GUD Commands:
 - **Run To-line** (_**C-c C-u, C-x C-a C-u**_):<a id="run-to-line"></a>  Continue execution to the line point is on
 - **Step Return** (_**C-c C-f, C-x C-a C-f**_):<a id="step-return"></a>  Run the program until the current stack frame returns or stops for some other reason.
 <!-- - **Inspect** (_**C-c C-p, C-x C-a C-p**_):<a id="inspect"></a>  Inspect the result of evaluating the (selected) text at point -->
-</details>
 
-<details open><summary><b>Shift Selection</b></summary>
-
+### Shift Selection
 GNU-style shift select mode: Holding down the **`[SHIFT]`** key while typing a cursor motion command sets the mark before moving point so that the region extends from the original position of point to its new position. Any subsequent shifted cursor motion \
 command avoids setting the mark anew; therefore, a series of shifted cursor motion commands will continuously extend the region. In addition to the usual ways of deactivating the mark, the mark is deactivated by any unshifted cursor motion command.
 - **Forward Character** (_**C-`[SHIFT]`-f**_):<a id="forward-character"></a>
@@ -55,21 +49,19 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
 - **Shift Select Mode** (_unbound_):<a id="shift-select-mode"></a>   Toggle value on command. If set, enable GNU-style shift-selection (see the GNU Emacs manual for more information)
   - If called with _**C-u**_, show current value without change
 
-</details>
+### Additional Re-bindings
 
-<details open><summary><b>Other Optional Bindings</b></summary>
-
-### Keyboard Macro Commands ###
+#### Keyboard Macros ###
 - **Kbd Macro Start** (_**`[F3]`**_):<a id="kbd-macro-start2"></a>  Start the definition of a Kbd Macro
 - **Kbd Macro End Or Call** (_**`[F4]`**_):<a id="kbd-macro-end-or-call2"></a>  end definition or execute the most recent Kbd Macro
-### Sexp Commands: ###
+#### Sexp Commands: ###
 - **Forward Balanced Expression** (_**M-`[RIGHT]`**_):<a id="forward-balanced-expression"></a>
   - Rebind override - **Forward History**: (_**C-x-`[RIGHT]`**_)<a id="forward-history"></a>
 - **Backward Balanced Expression** (_**M-`[LEFT]`**_):<a id="backward-balanced-expression"></a>
   - Rebind override - **Backward History**: (_**C-x-`[LEFT]`**_)<a id="backward-history"></a>
 - **Down List** (_**C-M-`[DOWN]`**_):<a id="down-list2"></a>
 - **Backward Up List** (_**C-M-`[UP]`**_):<a id="backward-up-list2"></a>
-### Paragraph, Line and Character Commands: ###
+#### Paragraph, Line and Character Commands: ###
 - **Forward paragraph** (_**C-`[DOWN]`**_):<a id="forward-paragraph3"></a>  Move forward to end of paragraph
 - **Backward paragraph** (_**C-`[UP]`**_):<a id="backward-paragraph3"></a>  Move backward to start of paragraph
 - **Open line** (_**C-o**_):<a id="open-line"></a>  Insert newline and leave cursor before it
@@ -79,19 +71,19 @@ command avoids setting the mark anew; therefore, a series of shifted cursor moti
   - This is actually just a side-effect of removing the default _Eclipse_ binding, so that it behaves the same as `[RET]`
 - **Transpose Characters** (_**C-t**_):<a id="transpose-characters2"></a>
   - Rebind override - **Show Hierarchy:** (_**C-`[`**_)<a id="show-hierarchy:"></a>
-### Numeric Arguments: ###
+#### Numeric Arguments: ###
 - Digit **Universal Argument** <a id="digit-argument2"></a>(_**C-0, C-1, C-2, C-3, C-4, C-5, C-6, C-7, C-8, C-9**_): controlled by an **Emacs+** preference (For Mac OS X users, this applies to _**Command-<some number>**_)
   - To enable the use of _**C-\<number\>**_ as digit-argument the **Emacs+** _Force digit-argument interpretation_ preference should be set. This is not enabled by default as a number of editor plugins use _**C-\<number\>**_ as either a command or a prefix argument (for example, the java editor uses _**C-2**_ as a prefix key for assorted _Quick Assist_ functionality). 
     - When the preference is on, then all the _**C-\<number\>**_ keys will always provide the digit-argument functionality. 
     - If the preference is off, then no overlapping _**C-\<number\>**_ keys will provide the digit-argument functionality. 
     - To make sure that _Eclipse's_ internal key bindings are built consistently, a restart of the workbench is strongly suggested whenever the preference is changed.
 
-### Language Specific Functionality: ###
+#### Language Specific Functionality: ###
 - **Open Declaration** (_**M-.**_):<a id="open-declaration"></a>  Open an editor on the selected element.  The mark is set on the current location before the command is executed.
   - Currently available in Java, JavaScript, C/C++, and (Aptana) Ruby
 - **Select Enclosing Element** (_**C-M-u**_):<a id="select-enclosing-element"></a>  Select the enclosing element
   - Currently available in Java and JavaScript
-### Miscellaneous: ###
+#### Miscellaneous: ###
 - **Undo+** (_**C-`/`**_):<a id="undo+2"></a>
   - Rebind override - **Toggle Comment** (_**M-;**_) or (_**ESC-;**_):<a id="toggle-comment"></a>  (aka comment-dwim in GNU-Emacs)
 - **Next View** (_**C-M-`[SHIFT]`-l**_):<a id="next-view"></a>
