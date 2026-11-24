@@ -3,7 +3,7 @@ In addition to the regular **Emacs+** plugin, there is an optional sub-feature t
 
 The notation _Rebind override_ shows the command that has had its binding replaced by the preceding command, followed by its new binding. 
 
-###Getting Information about Commands and their Bindings
+### Getting Information about Commands and their Bindings
 The following commands display their results in a Console window (except where noted).
 - **Apropos Command** (_**C-h a**_):<a id="apropos-command"></a>  Reads a string from the minibuffer and displays list of matching commands.
 - **Describe Bindings** (_**C-h b**_):<a id="describe-bindings"></a>  Shows a list of all currently active key bindings and the associated commands.
