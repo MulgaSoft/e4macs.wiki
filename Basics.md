@@ -1,3 +1,4 @@
+<a id="discussion"></a>
 **Emacs+** is a child key scheme of the _Eclipse_ provided **Emacs** scheme (which adds bindings for a number of the most basic movement and editing commands).  In general, only commands that are new to or extended in **Emacs+** are documented here.
 
 In command bindings _**M**_ (_**Meta**_) key is typically the _**Alt**_ or _**ESC**_ key on most systems (or when the _MacCmd feature_ is loaded on a Mac, the _**Command**_ key, ); _**C**_ is, of course, _**Ctrl**_.  In editor windows, in most cases if the command binding starts with _**M(eta)**_, _**ESC**_ may be used instead.
