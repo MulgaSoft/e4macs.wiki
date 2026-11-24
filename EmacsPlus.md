@@ -70,7 +70,7 @@
   * [Sexp Commands](./Optional-Features#sexp-commands) 
   * [Paragraph, Line and Character Commands](./Optional-Features#paragraph-line-and-character-commands)
   * [Numeric Arguments](./Optional-Features#numeric-arguments) 
-  * [Language Specific Functionality](./Optional-Features#language-specific=functionality) 
+  * [Language Specific Functionality](./Optional-Features#language-specific-functionality) 
   * [Miscellaneous](./Optional-Features#miscellaneous)  
  
 </details>
