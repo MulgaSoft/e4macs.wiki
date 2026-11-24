@@ -10,7 +10,7 @@
 - [Mark Ring](./Basics#mark-ring)
 - [Minibuffer](./Basics#minibuffer)
 - [Text Selection](./Basics#text-selection)
-- [Undo/Redo](./Basics#undo/redo)
+- [Undo/Redo](./Basics#undo-redo)
 - [Recentering the Buffer](./Basics#recentering-the-buffer)
 
 </details>
