@@ -2,6 +2,7 @@
 ### Commenting Commands
  
 - **Comment Line** (_**C-x C-;**_):<a id="comment-line"></a>  Comment or uncomment current line and leave point after it
+  - When a region is selected, comment or uncomment the region without moving point
   - _NB: This uses the Tm4e package (TextMate) which is present by default in recent Eclipsen, but may be missing in older versions_
 - **Toggle Line Comment** (_**C-;**_):<a id="toggle-line-comment"></a>  Comment or uncomment current line or region
   - _NB: This is available for C-like and select other editors_
